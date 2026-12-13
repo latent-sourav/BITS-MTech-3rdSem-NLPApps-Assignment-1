@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "social-media-llm-analysis"
+version = "1.0.0"
+description = "LLM-based social media sentiment, emotion, and theme analysis assignment"
+requires-python = ">=3.10"
+dependencies = [
+    "google-genai>=1.0.0",
+    "matplotlib>=3.8.0",
+    "openai>=1.30.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+social-analysis = "social_analysis.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
