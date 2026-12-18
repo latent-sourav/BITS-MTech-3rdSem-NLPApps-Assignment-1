@@ -49,6 +49,17 @@ class ReportingTests(unittest.TestCase):
         self.assertEqual(summary["potentially_emerging_topics"], [])
         self.assertIn("20 required", summary["emerging_topics_note"])
 
+    def test_theme_counts_are_case_normalized(self):
+        results = [
+            {**self.results[0], "topic": "Cleanliness and Location"},
+            {**self.results[1], "topic": " cleanliness and location "},
+        ]
+        summary = build_summary(self.posts, results)
+        self.assertEqual(
+            summary["recurring_themes"],
+            [{"theme": "cleanliness and location", "count": 2}],
+        )
+
     def test_writes_machine_readable_report_and_three_charts(self):
         with tempfile.TemporaryDirectory() as directory:
             output_dir = Path(directory)

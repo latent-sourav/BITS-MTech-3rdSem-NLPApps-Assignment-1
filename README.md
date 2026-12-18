@@ -2,7 +2,7 @@
 
 Python project for the NLP Applications Assignment 1 (PS-2). It cleans a CSV of social-media posts, asks a selected LLM API to classify sentiment/emotion/theme, analyzes the assignment's challenge post, and creates JSON/CSV/Markdown reports and charts.
 
-> **Assignment data requirement:** The five rows in `data/example_posts.csv` are fabricated smoke-test examples. They are not collected social-media data and do not satisfy the assignment's requirement for at least 100 posts. Choose one product/service/brand/campaign and provide at least 100 relevant, permitted posts in your own `data/posts.csv`.
+> **Assignment dataset:** `data/posts.csv` contains 200 real, filtered Airbnb guest reviews from an Inside Airbnb snapshot licensed under CC BY 4.0. Provenance and filtering details are in `docs/DATASET.md`. `data/example_posts.csv` contains only five fabricated smoke-test rows and must not be used as assignment evidence.
 
 ## What the application produces
 

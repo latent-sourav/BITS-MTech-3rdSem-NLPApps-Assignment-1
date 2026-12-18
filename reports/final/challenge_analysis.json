@@ -1,0 +1,27 @@
+{
+  "overall_sentiment": "Negative",
+  "emotions": [
+    "excited",
+    "furious",
+    "frustrated"
+  ],
+  "aspects": [
+    {
+      "aspect": "interface",
+      "sentiment": "Positive",
+      "evidence": "the interface looks much cleaner"
+    },
+    {
+      "aspect": "app stability",
+      "sentiment": "Negative",
+      "evidence": "the app keeps crashing whenever I try to make a payment"
+    },
+    {
+      "aspect": "support team",
+      "sentiment": "Negative",
+      "evidence": "The support team has not responded"
+    }
+  ],
+  "confidence": 0.95,
+  "justification": "Although the interface received positive feedback, the overall sentiment is negative because critical functionality issues (crashing during payments) and poor customer support caused the user to become 'furious', outweighing the initial praise."
+}

@@ -23,6 +23,34 @@ class FakeProvider:
 
 
 class AnalysisTests(unittest.TestCase):
+    def test_retries_malformed_post_batch(self):
+        class RetriesProvider(FakeProvider):
+            def __init__(self):
+                super().__init__('{"results":[]}')
+                self.responses = [
+                    '{"results":[{"post_id":"p1","sentiment":"Bad"}]}',
+                    json.dumps({"results": [{
+                        "post_id": "p1",
+                        "sentiment": "Positive",
+                        "emotion": "joy",
+                        "topic": "service",
+                        "evidence": "Great",
+                        "confidence": 0.9,
+                    }]}),
+                ]
+
+            def generate(self, prompt):
+                self.prompt = prompt
+                return self.responses.pop(0)
+
+        _, results = classify_posts(
+            RetriesProvider(),
+            "Sample app",
+            [Post("p1", "Great")],
+        )
+
+        self.assertEqual(results[0]["sentiment"], "Positive")
+
     def test_classifies_posts_and_preserves_input_order(self):
         response = json.dumps({"results": [
             {
@@ -66,6 +94,42 @@ class AnalysisTests(unittest.TestCase):
                 on_response=lambda prompt, raw: responses.append((prompt, raw)),
             )
         self.assertEqual(responses[0][1], '{"results":[]}')
+
+    def test_normalizes_emotion_labels(self):
+        response = json.dumps({"results": [{
+            "post_id": "p1",
+            "sentiment": "Neutral",
+            "emotion": "Not Identifiable",
+            "topic": "service",
+            "evidence": "No clear opinion",
+            "confidence": 0.6,
+        }]})
+
+        _, results = classify_posts(
+            FakeProvider(response),
+            "Airbnb",
+            [Post("p1", "No clear opinion")],
+        )
+
+        self.assertEqual(results[0]["emotion"], "not identifiable")
+
+    def test_maps_unlisted_emotion_to_other(self):
+        response = json.dumps({"results": [{
+            "post_id": "p1",
+            "sentiment": "Positive",
+            "emotion": "awe",
+            "topic": "service",
+            "evidence": "Wonderful stay",
+            "confidence": 0.6,
+        }]})
+
+        _, results = classify_posts(
+            FakeProvider(response),
+            "Airbnb",
+            [Post("p1", "Wonderful stay")],
+        )
+
+        self.assertEqual(results[0]["emotion"], "other")
 
     def test_validates_challenge_schema_and_prompt(self):
         response = json.dumps({

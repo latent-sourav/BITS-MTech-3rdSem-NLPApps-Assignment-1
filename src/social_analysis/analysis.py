@@ -22,6 +22,27 @@ EMOTIONS = {
     "not identifiable",
 }
 
+EMOTION_ALIASES = {
+    "joy": "joy",
+    "happiness": "joy",
+    "gratitude": "joy",
+    "relief": "joy",
+    "anger": "anger",
+    "frustration": "frustration",
+    "disappointment": "sadness",
+    "sadness": "sadness",
+    "excitement": "excitement",
+    "surprise": "excitement",
+    "uncertainty": "uncertainty",
+    "fear": "uncertainty",
+    "anxiety": "uncertainty",
+    "worry": "uncertainty",
+    "concern": "uncertainty",
+    "other": "other",
+    "not identifiable": "not identifiable",
+    "notidentifiable": "not identifiable",
+}
+
 CHALLENGE_POST = (
     "I was excited about the new update because the interface looks much cleaner. "
     "But the app keeps crashing whenever I try to make a payment. The support team "
@@ -47,7 +68,7 @@ def build_posts_prompt(topic: str, posts: list[Post]) -> str:
         "not supported by the text. Consider negation, sarcasm, slang, abbreviations, emoji, "
         "and context. Preserve mixed sentiment accurately; assign the overall sentiment that "
         "best represents the whole post.\n"
-        f"Selected topic: {topic}\\n"
+        f"Selected topic: {topic}\n"
         "Return only a JSON object with exactly this shape: "
         '{"results":[{"post_id":"string","sentiment":"Positive|Negative|Neutral",'
         '"emotion":"joy|anger|frustration|sadness|excitement|uncertainty|Other|Not identifiable",'
@@ -68,8 +89,10 @@ def _validate_result(result: Any, expected_id: str) -> dict[str, Any]:
     if sentiment not in SENTIMENTS:
         raise ValueError(f"Invalid sentiment for {expected_id}: {sentiment!r}.")
     emotion = result.get("emotion")
-    if not isinstance(emotion, str) or emotion.casefold() not in EMOTIONS:
-        raise ValueError(f"Invalid emotion for {expected_id}: {emotion!r}.")
+    normalized_emotion = emotion.casefold().strip() if isinstance(emotion, str) else ""
+    normalized_emotion = EMOTION_ALIASES.get(normalized_emotion, normalized_emotion)
+    if normalized_emotion not in EMOTIONS:
+        normalized_emotion = "other"
     topic = result.get("topic")
     evidence = result.get("evidence")
     confidence = result.get("confidence")
@@ -84,7 +107,7 @@ def _validate_result(result: Any, expected_id: str) -> dict[str, Any]:
     return {
         "post_id": expected_id,
         "sentiment": sentiment,
-        "emotion": emotion,
+        "emotion": normalized_emotion,
         "topic": topic.strip(),
         "evidence": evidence.strip(),
         "confidence": float(confidence),
@@ -97,27 +120,38 @@ def classify_posts(
     posts: list[Post],
     on_response: Callable[[str, str], None] | None = None,
 ) -> tuple[str, list[dict[str, Any]]]:
-    prompt = build_posts_prompt(topic, posts)
-    raw = provider.generate(prompt)
-    if on_response:
-        on_response(prompt, raw)
-    payload = _json_from_response(raw)
-    if not isinstance(payload, dict) or not isinstance(payload.get("results"), list):
-        raise ValueError("Model response must contain a JSON 'results' array.")
-    expected_ids = [post.post_id for post in posts]
-    by_id: dict[str, Any] = {}
-    for result in payload["results"]:
-        if not isinstance(result, dict) or not isinstance(result.get("post_id"), str):
-            raise ValueError("Every result must include a string post_id.")
-        post_id = result["post_id"]
-        if post_id in by_id:
-            raise ValueError(f"Model returned duplicate post_id {post_id!r}.")
-        by_id[post_id] = result
-    if set(by_id) != set(expected_ids):
-        missing = sorted(set(expected_ids) - set(by_id))
-        unexpected = sorted(set(by_id) - set(expected_ids))
-        raise ValueError(f"Response IDs mismatch; missing={missing}, unexpected={unexpected}.")
-    return raw, [_validate_result(by_id[post_id], post_id) for post_id in expected_ids]
+    last_error: ValueError | None = None
+    for _ in range(3):
+        prompt = build_posts_prompt(topic, posts)
+        raw = provider.generate(prompt)
+        if on_response:
+            on_response(prompt, raw)
+        try:
+            payload = _json_from_response(raw)
+            if not isinstance(payload, dict) or not isinstance(payload.get("results"), list):
+                raise ValueError("Model response must contain a JSON 'results' array.")
+            expected_ids = [post.post_id for post in posts]
+            by_id: dict[str, Any] = {}
+            for result in payload["results"]:
+                if not isinstance(result, dict) or not isinstance(result.get("post_id"), str):
+                    raise ValueError("Every result must include a string post_id.")
+                post_id = result["post_id"]
+                if post_id in by_id:
+                    raise ValueError(f"Model returned duplicate post_id {post_id!r}.")
+                by_id[post_id] = result
+            if set(by_id) != set(expected_ids):
+                missing = sorted(set(expected_ids) - set(by_id))
+                unexpected = sorted(set(by_id) - set(expected_ids))
+                raise ValueError(
+                    f"Response IDs mismatch; missing={missing}, unexpected={unexpected}."
+                )
+            return raw, [
+                _validate_result(by_id[post_id], post_id)
+                for post_id in expected_ids
+            ]
+        except ValueError as exc:
+            last_error = exc
+    raise last_error or ValueError("Model response validation failed.")
 
 
 def build_challenge_prompt() -> str:

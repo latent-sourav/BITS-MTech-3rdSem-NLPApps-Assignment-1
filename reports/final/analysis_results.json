@@ -1,0 +1,1602 @@
+[
+  {
+    "post_id": "airbnb-15066586",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment features and stay",
+    "evidence": "Wonderful stay- it was exactly what we needed.",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "airbnb-21810844",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host hospitality and location",
+    "evidence": "The apartment is large, clean with many original features.",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "airbnb-27434334",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment cleanliness and convenience",
+    "evidence": "The apartment was very clean and convenient to downtown.",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "airbnb-38893053",
+    "sentiment": "Negative",
+    "emotion": "frustration",
+    "topic": "neighborhood and comfort issues",
+    "evidence": "I wouldn't stay again. The flat also does not have air con",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "airbnb-457366954464901293",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "cleanliness and host",
+    "evidence": "The place is clean and the host is very nice",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-695544085190177036",
+    "sentiment": "Negative",
+    "emotion": "frustration",
+    "topic": "cleanliness and broken furniture",
+    "evidence": "It was much dirtier in person and half the furniture was broken.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-17665203",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment quality and host responsiveness",
+    "evidence": "Could not have been happier.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-18213336",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host hospitality and location",
+    "evidence": "Terra was super welcoming and accommodating!",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "airbnb-18641356",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location and cleanliness",
+    "evidence": "Muy bien ubicado, limpio y acogedor.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-19110185",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "host and urban setting",
+    "evidence": "my boyfriend and I enjoyed the urban setting and had a blast!",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-19235465",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment size and location",
+    "evidence": "We had a good time there.",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "airbnb-19761821",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host and apartment quality",
+    "evidence": "I would highly recommend Terra and her executive suite.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-19835853",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "stay and parking",
+    "evidence": "Our very short stay at Terra's was very nice.",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "airbnb-20622110",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment cleanliness and host",
+    "evidence": "I will stay here again the next time I'm in Albany!",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-20703385",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host and amenities",
+    "evidence": "Terra was an excellent host.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-21040844",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "stay experience and location",
+    "evidence": "We had a marvelous stay, and Terra was a very accommodating host.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-21138885",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment comfort and host hospitality",
+    "evidence": "Would recommend to visitors to the Capital Region.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-21329373",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host and apartment atmosphere",
+    "evidence": "Terra was awesome!",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-22448483",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host and neighborhood",
+    "evidence": "Terra is wonderfully sweet and helpful.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-22743743",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "property cleanliness and location",
+    "evidence": "Terra was very welcoming and property was very neat and tidy.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-23016025",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment features and location",
+    "evidence": "This is a wonderful, cute apartment in a fantastic location.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-23038071",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "communication and location",
+    "evidence": "The apartment is immaculate and in a great location!",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-23165706",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "building and host responsiveness",
+    "evidence": "very comfortable... she was very responsive to our request",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "airbnb-23329564",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment experience and parking",
+    "evidence": "The apartment was great!",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-24022288",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location and kitchen",
+    "evidence": "Would definitely stay here again if I come back to Albany.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-24317066",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "accommodation quality",
+    "evidence": "Fantastic place, fantastic host.",
+    "confidence": 0.99
+  },
+  {
+    "post_id": "airbnb-24371260",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "great visit and location",
+    "evidence": "We had a great visit! Terra was very welcoming and responsive...",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-24684113",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "escape and apartment comfort",
+    "evidence": "Staying at Terra's was the perfect escape we needed.",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-30052621",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "amenities and location",
+    "evidence": "A++ AWESOME Place to stay in Albany.",
+    "confidence": 0.99
+  },
+  {
+    "post_id": "airbnb-30162469",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment and host",
+    "evidence": "Terra's apartment is great -- it has everything you need",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-30472949",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location and space",
+    "evidence": "The area was perfect and the space was lovely.",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-30748739",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "cleanliness and location",
+    "evidence": "Clean, comfortable and well located.",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-30963305",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "convenient location",
+    "evidence": "Terra's apartment is comfortable, functional, and centrally located",
+    "confidence": 0.97
+  },
+  {
+    "post_id": "airbnb-31139264",
+    "sentiment": "Positive",
+    "emotion": "frustration",
+    "topic": "location and noise",
+    "evidence": "At night, it is loud, though.",
+    "confidence": 0.85
+  },
+  {
+    "post_id": "airbnb-31479152",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host responsiveness and parking",
+    "evidence": "Terra was extremely easy and accommodating to work with.",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-31604605",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment features",
+    "evidence": "The flat was great... Clean, modern and had everything we needed.",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-31810774",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "first-time experience and host",
+    "evidence": "Terra clearly demonstrated that this business model works!",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-32072682",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host help and parking",
+    "evidence": "Terra was great -- It was my first time using AirBnB",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-32354040",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host communication",
+    "evidence": "Terra is great - very helpful and communicative.",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-34027454",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "convenience and comfort",
+    "evidence": "Very nice and convenient place to stay.",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-34756306",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host and convenience",
+    "evidence": "Terra was an excellent host and her place was super convenient",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-34916499",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "amenities and surroundings",
+    "evidence": "Awesome place, very clean, wifi, TV, full kitchen.",
+    "confidence": 0.99
+  },
+  {
+    "post_id": "airbnb-35468060",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "modern apartment and parking",
+    "evidence": "the place was exactly as described and shown in the pictures",
+    "confidence": 0.97
+  },
+  {
+    "post_id": "airbnb-35749883",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "character and location",
+    "evidence": "Fantastic place with a lot of character!",
+    "confidence": 0.96
+  },
+  {
+    "post_id": "airbnb-35980555",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host and neighborhood",
+    "evidence": "Terra was a fantastic host. Very accommodating and easy to contact.",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-36066543",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "stay and host flexibility",
+    "evidence": "We really enjoyed our stay at Terra's apartment",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-36354305",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "bed comfort and remodeling",
+    "evidence": "Terra was amazing and so was her place.",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-36465495",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "overall stay",
+    "evidence": "My stay at Terra's place was everything that I was looking for and more!",
+    "confidence": 0.99
+  },
+  {
+    "post_id": "airbnb-36774627",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "cleanliness and location with noise note",
+    "evidence": "The apartment was clean and comfortable. Excellent location",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-37086298",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "amenities and nightlife",
+    "evidence": "The apartment was clean and quite nice. It was so nice having access to the washer and dryer",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-38347381",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Accommodation quality and location",
+    "evidence": "Terra's place was clean, beautiful and perfectly located",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-38470625",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Location and overall experience",
+    "evidence": "Great location and a wonderful experience overall!",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-38533079",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Host responsiveness and comfort",
+    "evidence": "Terra was very responsive to my questions. She was a great host.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-38712860",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Prime location and communication",
+    "evidence": "Terra's place was wonderful. Located in a prime location",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-39405684",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Location and host coordination",
+    "evidence": "Great location and easy coordinating w host",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-40340886",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Neighborhood and home feeling",
+    "evidence": "I had a great experience and it's in a great neighborhood.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-41712793",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Host, parking, and location",
+    "evidence": "Terra was a great host. Super easy checkin, easy access to private parking area, and great location",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-43340461",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "First-time Airbnb experience",
+    "evidence": "This was my first time using Airbnb and thanks to Terra it won't be my last.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-43435979",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Cleanliness and comfort",
+    "evidence": "The apartment was very clean and comfortable. The bed was very cozy!",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-43885883",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Apartment appearance and host",
+    "evidence": "The apartment was stunning, Terra was an amazing host",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-43939692",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Location and cleanliness",
+    "evidence": "Great location. Beautiful and clean apartment.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-44506170",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Stay quality and location",
+    "evidence": "This was a great stay. Location was surrounded by cafes and restaurants",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-45117311",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Overall experience and cleanliness",
+    "evidence": "Overall excellent experience. Very clean apartment",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-45636788",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Workspace and cleanliness",
+    "evidence": "Apartment was lovely and clean. We worked from the apartment in the morning, wifi connection was strong",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-45803771",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Communication and check-in",
+    "evidence": "Communication by text was super easy and check-in was seamless.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-46431924",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Room and location",
+    "evidence": "Nice room good location.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-46633751",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Apartment beauty and host responsiveness",
+    "evidence": "What a great apartment, Terra was very quick to respond",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-47235394",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Stay enjoyment with minor noise note",
+    "evidence": "I enjoyed my time here. All in all, clean, secure, and comfortable.",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "airbnb-47360283",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Apartment ambiance and location",
+    "evidence": "I thoroughly enjoyed staying at Terra's apartment. It was centrally located",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-47483174",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Comfort and communication",
+    "evidence": "Terra's place was very comfortable and clean. The communication worked perfectly",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-48066501",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "Host hospitality and historic charm",
+    "evidence": "Exceeded our expectations.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-48236755",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Location and pricing",
+    "evidence": "Good location and fairy priced.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-48978040",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Cleanliness and location",
+    "evidence": "This place was great! Clean modern and right in fun Albany location!",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-49228816",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Host and convenient location",
+    "evidence": "Terra was a great host and easy to communicate with. Her place is conveniently located",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-49429850",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "Parking, cleanliness, and host",
+    "evidence": "This place is legit. Parking spot was super convenient, everything was clean",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-49792440",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "accommodation quality and host",
+    "evidence": "this airbnb is a godsend. I would definitely rent again.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-50464634",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment amenities",
+    "evidence": "The apartment was great - fantastic space",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-50838966",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment and location",
+    "evidence": "A really cute little apartment. Enjoyed our stay.",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "airbnb-50977312",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host and neighborhood",
+    "evidence": "Loved the place, loved the neighborhood, and Terra was a great host",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-51026931",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "hosting and location",
+    "evidence": "We LOVED her place and the location!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-51113434",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment cleanliness and comfort",
+    "evidence": "Loved this apartment. Very comfortable for 2 people. Everything spotless",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-52447287",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "building and apartment aesthetics",
+    "evidence": "A beautiful apartment with really high ceilings, all in a gorgeous old building",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-52487305",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "rental convenience and cleanliness",
+    "evidence": "Great 1 bedroom rental! Located in a great neighborhood. Cozy, clean",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-53522856",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host communication and location",
+    "evidence": "The apartment was very clean, private and the locale was central and convenient.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-53670093",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment perfection and host",
+    "evidence": "Terra's place was perfect! The neighborhood was really fun and in a great location.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-53712728",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment size and kitchen",
+    "evidence": "The apartment was perfect for 2 of us. The big kitchen was great",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-56760176",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "cleanliness and location",
+    "evidence": "Thank you for the great place. It was clean and comfortable. The location was very convenient.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-56826960",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "cleanliness and host responsiveness",
+    "evidence": "The apartment was so clean and in super convenient location. Terra was absolutely phenomenal to work with",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-56998777",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location and space",
+    "evidence": "Great location and a great space! Would definitely come back again.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-57138174",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment and host",
+    "evidence": "This was a very nice apartment in a decent part of town. Terra was a great host",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "airbnb-57496078",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "hospitality and experience",
+    "evidence": "Such a great and hospitable experience! Terra is lovely",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-58527678",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location and host accommodation",
+    "evidence": "Terras Place was awesome perfect location clean and simple",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-59269509",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "cleanliness and host",
+    "evidence": "Very neat and clean. Close to everything. Great host!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-59456699",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "apartment charm and host",
+    "evidence": "Very cool, quaint apartment near everything in Albany. Terra was amazing",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-59623965",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment and location",
+    "evidence": "Great apartment, fantastic location. Well equipped",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-59662127",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host and location",
+    "evidence": "Terra was a very nice host and easy to communicate with. Her place is clean, spacious and ideally located",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-59867680",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location and cleanliness",
+    "evidence": "Terra's place was great! It was perfectly located, very clean and cool",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-60006987",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "repeat stay and location",
+    "evidence": "Second time staying here. Great location, nice place, friendly host",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-60748314",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "family-friendly stay and location",
+    "evidence": "This apartment was an ideal stay for us... Terra was a great host",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-61264369",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment accuracy and neighborhood",
+    "evidence": "Place was exactly like it is pictured and in the best part of town! One of the best places I've stayed",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-61339112",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host and stay",
+    "evidence": "This is the second time I've stayed at Terra's place and it was just a good as the first.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-61730901",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location and amenities",
+    "evidence": "Terra's place was great and in a prime location.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-61780282",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment and host",
+    "evidence": "Very cosy apartment, well situated, free parking facilities.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-62281520",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "stay experience",
+    "evidence": "We met Terra and had a great conversation. It was our second time staying there.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-63112687",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "convenience and location",
+    "evidence": "Our stay at this apartment was easy and convenient.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-63610092",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "amenities and host",
+    "evidence": "I had an excellent stay here during my trip to Albany.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-63849489",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host and area",
+    "evidence": "Terra was awesome. She made sure every thing was all set and ready to go.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-69525457",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location and host",
+    "evidence": "Terra's place was great - perfect size for my boyfriend and me",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-70856253",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "last-minute booking",
+    "evidence": "Terra saved the day. The apartment was great and in a very cool historic property.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-71108819",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "accommodation experience",
+    "evidence": "My visit here was nothing less than amazing.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-71621020",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location and accessibility",
+    "evidence": "Terra's place was exactly what my friend and I were looking for.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-72146635",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location and cleanliness",
+    "evidence": "Beautiful apt to stay in Albany.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-72563972",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location and transit",
+    "evidence": "Had a great stay at Terra's spot. Loved the location by the park",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-73838492",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location and check-in",
+    "evidence": "Staying at Terra's place was great.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-81541935",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "short notice and location",
+    "evidence": "Thankful to Terra. She responded to us on short notice",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-82463220",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host and neighborhood",
+    "evidence": "Terra was a great host!",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-83371240",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "convenience and parking",
+    "evidence": "Terra's apartment was a great, convenient place to stay within the city.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-84661835",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host flexibility",
+    "evidence": "Terra was fantastic to work with, and the apartment was just as described.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-85218998",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "first-time experience",
+    "evidence": "This was my first Airbnb experience and it was super easy from start to finish!",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-85652429",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "check-in and host",
+    "evidence": "Nice place . Terra was very helpful and made checking in easy",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-85894548",
+    "sentiment": "Positive",
+    "emotion": "not identifiable",
+    "topic": "apartment accessibility",
+    "evidence": "The apartment is easy to access and is exactly as it appears in the listing.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-87929233",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location",
+    "evidence": "Terra was a great host and the apt was exactly as described. The best thing was the location",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-88581213",
+    "sentiment": "Positive",
+    "emotion": "not identifiable",
+    "topic": "communication and space",
+    "evidence": "Terra's communication was great in the weeks leading up to our stay",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "airbnb-89455564",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "general appreciation",
+    "evidence": "great place and host!",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-89700697",
+    "sentiment": "Positive",
+    "emotion": "not identifiable",
+    "topic": "apartment features",
+    "evidence": "Nice apartment! Everything u need inside. Easy to check in/ check out",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-90504529",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host communication and space",
+    "evidence": "Terra was great at communicating",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-123275073",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "cleanliness and convenience",
+    "evidence": "Awesome and clean space.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-123938673",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "overall stay and location",
+    "evidence": "Terra's place was a dream!",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-144394403",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "cleanliness and coziness",
+    "evidence": "Terra's place was clean, cozy",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-146372642",
+    "sentiment": "Neutral",
+    "emotion": "other",
+    "topic": "noise versus convenience",
+    "evidence": "if you are not planning on staying out late it is very loud",
+    "confidence": 0.85
+  },
+  {
+    "post_id": "airbnb-192550576",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host hospitality and location",
+    "evidence": "Terra is a fabulous host",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-193746754",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location and instructions",
+    "evidence": "Great location!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-194024902",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "homey atmosphere and location",
+    "evidence": "Nice place, very homey",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "airbnb-195275802",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "neighborhood and cleanliness",
+    "evidence": "A great apartment in a fun neighborhood.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-196018107",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "apartment charm and amenities",
+    "evidence": "What a great little place!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-197037620",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location and check-in",
+    "evidence": "Terra's apartment was great.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-198806904",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location and comfort",
+    "evidence": "fantastic location and extremely comfortable",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-199704467",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location and apartment quality",
+    "evidence": "Location is great.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-200776035",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "space and lively neighborhood",
+    "evidence": "Spacious and central to many places",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-201092572",
+    "sentiment": "Neutral",
+    "emotion": "other",
+    "topic": "location and noise",
+    "evidence": "Location is great but noisy avenue",
+    "confidence": 0.85
+  },
+  {
+    "post_id": "airbnb-201523488",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "space and location",
+    "evidence": "Great space and location",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-203205116",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "first-time experience and location",
+    "evidence": "it was a great experience",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-203665208",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "accommodations",
+    "evidence": "Charming accommodations.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-205003065",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "cleanliness and location",
+    "evidence": "This apartment is clean, cormfortable",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-206075879",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location and responsiveness",
+    "evidence": "Nice place in a good location.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-206457949",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "location and host communication",
+    "evidence": "Perfect location!",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-206675694",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "unique location and stay",
+    "evidence": "Great location, in an old police station.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-206934585",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location, comfort, and noise management",
+    "evidence": "This place is in an awesome location",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "airbnb-207601256",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "overall satisfaction",
+    "evidence": "We love this place",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-209924843",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "cleanliness, comfort, and location",
+    "evidence": "The apartment was clean, comfortable",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-210287552",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Cleanliness and location",
+    "evidence": "Nice clean place only a shot walk from the park",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-210851465",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Apartment space and host responsiveness",
+    "evidence": "Great, spacious apartment in a convenient location",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-212397100",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Apartment comfort and location",
+    "evidence": "wish I could have stayed longer in Albany",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-212617186",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "Location and host communication",
+    "evidence": "excellent place and excellent host",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-215252020",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Parking and convenience",
+    "evidence": "Terra's place is awesome. Off street parking was wonderful.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-215946040",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Check-in and cleanliness",
+    "evidence": "Overall it was a great stay",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-216322914",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Location",
+    "evidence": "Excellent place to stay in the heart of the city",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-216925747",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Location and quality",
+    "evidence": "Nice place. Convenient location",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-217506963",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Location and coziness",
+    "evidence": "Great location, very cozy living room and kitchen",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-217925567",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "Overall stay experience",
+    "evidence": "Overall, a perfect stay in Albany",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-220460788",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "property quality and location",
+    "evidence": "over all it was a good place. Would stay again.",
+    "confidence": 0.85
+  },
+  {
+    "post_id": "airbnb-222050310",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "accommodation style and location",
+    "evidence": "We had a great stay!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-224244642",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment features and location",
+    "evidence": "It was a really nice stay!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-224567386",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "property comfort",
+    "evidence": "This place is a gem.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-225149398",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "returning guest experience",
+    "evidence": "My second time here... wonderful! :)",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-226226963",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment amenities",
+    "evidence": "It's a true home away from home.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-226409130",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "apartment and location",
+    "evidence": "This is a cozy and fancy apartment. The location is great",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-227019867",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "overall quality",
+    "evidence": "Place was excellent !",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-228033142",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host communication and property",
+    "evidence": "Great place and Terra was always available!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-228187243",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host hospitality and location",
+    "evidence": "Terra was an amazing host.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-228973323",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Host communication and location",
+    "evidence": "Terra was very quick to respond to our questions. Her space was very clean.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-230685382",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Accommodation quality and hospitality",
+    "evidence": "Terra’s place was more than I expected. My time there was perfect.",
+    "confidence": 0.98
+  },
+  {
+    "post_id": "airbnb-231120402",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Apartment features",
+    "evidence": "This is a true 5-star find.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-231487136",
+    "sentiment": "Positive",
+    "emotion": "not identifiable",
+    "topic": "Location convenience and parking",
+    "evidence": "Terra's place was very easy to access and the parking spot was a bonus for sure.",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "airbnb-249063533",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Location and walkability",
+    "evidence": "A lovely little space in a great location.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-249706361",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Style and location",
+    "evidence": "Very stylish place in a great location.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-250032523",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Cleanliness and location",
+    "evidence": "Great place- exactly what we expected.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-251726807",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Cosiness and accessibility",
+    "evidence": "Definitely a cute and cozy apartment.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-255466915",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Location quality",
+    "evidence": "Great place in a great Albany location",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-256290044",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Convenience and atmosphere",
+    "evidence": "Nice and cozy spot close to night life food etc",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-258127798",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Location and noise",
+    "evidence": "Excellent location! Very near many eclectic restaurants...",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "airbnb-260993608",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Cleanliness and location",
+    "evidence": "Overall a pleasant place to stay.",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "airbnb-263318827",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "Location and amenities",
+    "evidence": "Will definitely recommend to family and friends. Thanks Terra for the awesome accommodations.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-266759836",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Accommodation quality",
+    "evidence": "Very nice place with easy access.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-270122209",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Overall stay and noise",
+    "evidence": "Overall we had a really great time!",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "airbnb-271507492",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Neighborhood and location",
+    "evidence": "Great place! Central, active neighborhood.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-275288606",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "Apartment and location",
+    "evidence": "What a great apartment! Clean, historic, and walking distance...",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-280130301",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Check-in and parking",
+    "evidence": "Check-in und die gesamte Organisation waren super.",
+    "confidence": 0.9
+  },
+  {
+    "post_id": "airbnb-281185037",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "General satisfaction",
+    "evidence": "Great place to stay!",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-282563056",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "Apartment features and location",
+    "evidence": "Lovely, roomy apartment in an historic building located in the heart of Albany.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-283355332",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "accommodation quality and location",
+    "evidence": "This is my favorite building to stay in when visiting Albany.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-286598069",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "parking and directions",
+    "evidence": "Terra's place was great.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-287010416",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "cleanliness and location",
+    "evidence": "Nice spot, very clean. Great location in Albany.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-288362621",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host communication and cleanliness",
+    "evidence": "Would recommend this place to everyone.",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-288765282",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location and neighborhood",
+    "evidence": "Home away in the heart of Albany.",
+    "confidence": 0.95
+  },
+  {
+    "post_id": "airbnb-291161892",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "overall stay and host communication",
+    "evidence": "We would absolutely stay here again when we are in Albany again!",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-293633912",
+    "sentiment": "Neutral",
+    "emotion": "frustration",
+    "topic": "amenities and supplies",
+    "evidence": "Would love to have some more expected supplies",
+    "confidence": 0.85
+  },
+  {
+    "post_id": "airbnb-295443124",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "cleanliness and location",
+    "evidence": "We had a great stay at Terra’s place!",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-297913580",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "location and apartment features",
+    "evidence": "Great location. Lots of places to eat and drink in walking distance",
+    "confidence": 1.0
+  },
+  {
+    "post_id": "airbnb-299264071",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "appearance and location",
+    "evidence": "Beautiful place and great location.",
+    "confidence": 1.0
+  }
+]

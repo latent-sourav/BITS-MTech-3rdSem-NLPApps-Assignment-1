@@ -12,6 +12,10 @@ from typing import Any
 from .data import Post
 
 
+def normalize_theme(theme: str) -> str:
+    return " ".join(theme.split()).casefold()
+
+
 def build_summary(posts: list[Post], results: list[dict[str, Any]]) -> dict[str, Any]:
     total = len(results)
     if not total:
@@ -19,9 +23,11 @@ def build_summary(posts: list[Post], results: list[dict[str, Any]]) -> dict[str,
 
     sentiment_counts = Counter(result["sentiment"] for result in results)
     emotion_counts = Counter(result["emotion"] for result in results)
-    theme_counts = Counter(result["topic"].strip() for result in results)
+    theme_counts = Counter(normalize_theme(result["topic"]) for result in results)
     negative_themes = Counter(
-        result["topic"].strip() for result in results if result["sentiment"] == "Negative"
+        normalize_theme(result["topic"])
+        for result in results
+        if result["sentiment"] == "Negative"
     )
     summary: dict[str, Any] = {
         "post_count": total,
@@ -60,7 +66,7 @@ def build_summary(posts: list[Post], results: list[dict[str, Any]]) -> dict[str,
                 date = date.replace(tzinfo=timezone.utc)
             else:
                 date = date.astimezone(timezone.utc)
-            dated.append((date, result["topic"].strip()))
+            dated.append((date, normalize_theme(result["topic"])))
 
     if len(dated) >= 20:
         dated.sort(key=lambda item: item[0])
