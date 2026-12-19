@@ -124,6 +124,10 @@
     "share_at_or_above_0.95": 0.755,
     "share_below_0.7": 0.0
   },
+  "evidence_verified_count": 199,
+  "evidence_unverified_ids": [
+    "airbnb-280130301"
+  ],
   "evidence_verified_share": 0.995,
   "positive_posts_with_unexpected_emotion": [
     "airbnb-31139264",

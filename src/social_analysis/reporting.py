@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import csv
 import json
+import os
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -72,6 +73,10 @@ def build_summary(posts: list[Post], results: list[dict[str, Any]]) -> dict[str,
                 sum(r["confidence"] >= 0.95 for r in results) / total, 3),
             "share_below_0.7": round(sum(r["confidence"] < 0.7 for r in results) / total, 3),
         },
+        "evidence_verified_count": sum(bool(r.get("evidence_verified", True)) for r in results),
+        "evidence_unverified_ids": [
+            r["post_id"] for r in results if not r.get("evidence_verified", True)
+        ],
         "evidence_verified_share": round(
             sum(bool(r.get("evidence_verified", True)) for r in results) / total, 3),
         "positive_posts_with_unexpected_emotion": [
@@ -187,10 +192,13 @@ def _key_observations(summary: dict[str, Any]) -> list[str]:
             f"{len(odd)} Positive posts carry a negative/other/not-identifiable emotion "
             f"({', '.join(odd[:6])}{'...' if len(odd) > 6 else ''}) and should be spot-checked."
         )
-    notes.append(
-        f"{summary['evidence_verified_share']:.0%} of evidence quotes were found verbatim "
-        "in the post text."
-    )
+    verified = summary["evidence_verified_count"]
+    line = (f"{verified} of {total} evidence quotes ({verified / total:.1%}) were found "
+            "verbatim in the post text")
+    if summary["evidence_unverified_ids"]:
+        line += (f"; the rest ({', '.join(summary['evidence_unverified_ids'])}) are "
+                 "paraphrased or translated and should be read as unverified")
+    notes.append(line + ".")
     return notes
 
 
@@ -403,8 +411,8 @@ def write_report(output_dir: Path, posts: list[Post], results: list[dict[str, An
     if stress:
         from .evaluate import evaluation_markdown
         lines.extend(["### Stress test on purpose-written hard posts", "",
-                      "| Post | Model sentiment | Model emotion | Model theme | Confidence |",
-                      "|---|---|---|---|---|"])
+                      "| Post | Sentiment | Emotion | Theme | Conf. |",
+                      "|------------------------------|----------|----------|--------------------|-----|"])
         stress_text = {p.post_id: p.text for p in stress["posts"]}
         for row in stress["results"]:
             lines.append(
@@ -414,6 +422,22 @@ def write_report(output_dir: Path, posts: list[Post], results: list[dict[str, An
         if stress.get("evaluation"):
             lines.extend(evaluation_markdown("Stress test vs. expected labels",
                                              stress["evaluation"]))
+    lines.extend(["## Visualizations", ""])
+    for filename, caption in (
+        ("sentiment_distribution.png", "Sentiment distribution"),
+        ("emotion_distribution.png", "Emotion distribution"),
+        ("frequent_themes.png", "Frequently discussed themes"),
+        ("theme_sentiment.png", "Sentiment by theme"),
+    ):
+        lines.extend([f"![{caption}](charts/{filename})", ""])
+    if context.get("evidence_images"):
+        lines.extend(["## Evidence of execution on the Prayogshala Virtual Lab", "",
+                      "Screenshots from the student's Prayogshala session (address bar "
+                      "cropped) showing the account, the full command, and the completed "
+                      "run.", ""])
+        for caption, image_path in context["evidence_images"]:
+            relative = os.path.relpath(image_path, output_dir).replace(os.sep, "/")
+            lines.extend([f"![{caption}]({relative})", ""])
     lines.extend([
         "## Limitations",
         "",

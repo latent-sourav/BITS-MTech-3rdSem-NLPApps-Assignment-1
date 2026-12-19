@@ -114,8 +114,22 @@ Resume is allowed only when topic, provider/model, and post IDs match the saved 
 3. In the lab terminal, create/activate a virtual environment if permitted, install the project with `python -m pip install -e .`, and configure the provider key using the environment-variable mechanism permitted by the lab. Keep the key out of notebook cells, screenshots, and reports.
 4. Run the smoke test once, then the full command above. If a batch fails for quota, follow the error, wait for reset or explicitly select a configured alternative, and use `--resume`.
 5. Open `reports/final/report.md`, check the output counts and representative posts, and verify all three PNG charts exist. Review `prompts_and_responses.jsonl` and the JSON results for malformed or unsupported classifications.
-6. Capture the required Prayogshala portal screenshot that shows your own credentials/access proof. Keep it only in the private submission location required by the course; do not commit it or share it publicly. This proof must be captured by each student/account holder as the instructor requires.
+6. Capture the required Prayogshala portal screenshots showing your own account and the completed run. **Crop out the browser address bar before saving or committing them**: it contains a live session token. Save them under `docs/evidence/` and embed them with `--evidence-image` (see below).
 7. Download the report files and charts and assemble the final submission using [the team/report checklist](docs/TEAM_AND_REPORT.md).
+
+### Rebuild the report and PDF without calling the API
+
+```bash
+python -m social_analysis --report-only --input data/posts.csv --topic "Airbnb guest stays" \
+  --themes-file data/themes_airbnb.txt --gold data/gold_labels.csv \
+  --stress-input data/stress_posts.csv --stress-gold data/stress_gold.csv \
+  --dataset-notes docs/DATASET.md --output-dir reports/final \
+  --evidence-image docs/evidence/prayogshala_command_and_run.png \
+  --evidence-image docs/evidence/prayogshala_run_complete.png
+python scripts/build_pdf.py reports/final      # needs pandoc + xelatex
+```
+
+`--report-only` regenerates `report.md` and the charts from the saved JSON results (no API call). `scripts/build_pdf.py` writes `reports/final/report.pdf` with the charts and screenshots embedded; emoji are shown as text labels in the PDF only.
 
 ## 7. Run tests without an API key
 

@@ -87,6 +87,15 @@ def _parser() -> argparse.ArgumentParser:
         help="Markdown file with dataset provenance, embedded in the report.",
     )
     parser.add_argument(
+        "--evidence-image", action="append", default=[], metavar="PATH",
+        help="Screenshot to embed in the report as execution evidence (repeatable).",
+    )
+    parser.add_argument(
+        "--report-only", action="store_true",
+        help="Rebuild report.md/charts from the saved results in --output-dir without any "
+             "API call (needs analysis_results.json and challenge_analysis.json).",
+    )
+    parser.add_argument(
         "--allow-small",
         action="store_true",
         help="Allow fewer than 100 usable posts (for smoke tests only).",
@@ -97,6 +106,48 @@ def _parser() -> argparse.ArgumentParser:
         help="Resume a partial run in this output directory if input IDs/topic/provider match.",
     )
     return parser
+
+
+def _context(args: argparse.Namespace, cleaning_counts: dict[str, int],
+             themes: list[str]) -> dict[str, Any]:
+    context: dict[str, Any] = {
+        "topic": args.topic.strip(),
+        "cleaning_counts": cleaning_counts,
+        "batch_size": args.batch_size,
+        "themes": themes,
+        "evidence_images": [
+            (f"Prayogshala evidence {index}", Path(path))
+            for index, path in enumerate(getattr(args, "evidence_image", []) or [], start=1)
+        ],
+    }
+    if getattr(args, "dataset_notes", None):
+        context["dataset_notes"] = args.dataset_notes.read_text(encoding="utf-8")
+    return context
+
+
+def _rebuild_report(args: argparse.Namespace, posts: list[Post],
+                    cleaning_counts: dict[str, int], themes: list[str]) -> None:
+    """Regenerate the report from saved results; makes no API call."""
+    out = args.output_dir
+    results = json.loads((out / "analysis_results.json").read_text(encoding="utf-8"))
+    challenge = json.loads((out / "challenge_analysis.json").read_text(encoding="utf-8"))
+    if {row["post_id"] for row in results} != {post.post_id for post in posts}:
+        raise ValueError("Saved results do not match the input posts; rerun the analysis.")
+    transcript = out / "prompts_and_responses.jsonl"
+    first = json.loads(transcript.read_text(encoding="utf-8").splitlines()[0])
+    context = _context(args, cleaning_counts, themes)
+    if getattr(args, "gold", None):
+        context["evaluation"] = evaluate(results, load_gold(args.gold))
+    if getattr(args, "stress_input", None):
+        stress_posts, _ = load_posts(args.stress_input)
+        stress_results = json.loads(
+            (out / "stress_test_results.json").read_text(encoding="utf-8"))
+        context["stress"] = {"posts": stress_posts, "results": stress_results}
+        if getattr(args, "stress_gold", None):
+            context["stress"]["evaluation"] = evaluate(
+                stress_results, load_gold(args.stress_gold))
+    write_report(out, posts, results, challenge, first["provider"], first["model"], context)
+    print(f"Report rebuilt in {out.resolve()} (no API calls made).")
 
 
 def run(args: argparse.Namespace) -> None:
@@ -116,6 +167,10 @@ def run(args: argparse.Namespace) -> None:
             f"Only {len(posts)} usable posts remain after cleaning; the assignment requires "
             "at least 100. Use --allow-small only for a smoke test."
         )
+
+    if getattr(args, "report_only", False):
+        _rebuild_report(args, posts, cleaning_counts, themes)
+        return
 
     provider = create_provider(args.provider)
     min_interval = getattr(args, "min_interval", None)
@@ -194,14 +249,7 @@ def run(args: argparse.Namespace) -> None:
             "challenge-post",
         ),
     )
-    context: dict[str, Any] = {
-        "topic": args.topic.strip(),
-        "cleaning_counts": cleaning_counts,
-        "batch_size": args.batch_size,
-        "themes": themes,
-    }
-    if getattr(args, "dataset_notes", None):
-        context["dataset_notes"] = args.dataset_notes.read_text(encoding="utf-8")
+    context = _context(args, cleaning_counts, themes)
     if getattr(args, "gold", None):
         context["evaluation"] = evaluate(completed, load_gold(args.gold))
     if getattr(args, "stress_input", None):

@@ -87,6 +87,37 @@ class CliSmokeTests(unittest.TestCase):
             self.assertTrue((output_dir / "report.md").is_file())
             self.assertEqual(len(list((output_dir / "charts").glob("*.png"))), 4)
 
+    def test_report_only_rebuilds_with_charts_and_evidence_without_api(self):
+        from PIL import Image
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            csv_path = root / "posts.csv"
+            with csv_path.open("w", encoding="utf-8", newline="") as output:
+                writer = csv.DictWriter(output, fieldnames=["post_id", "text"])
+                writer.writeheader()
+                writer.writerows(
+                    {"post_id": f"p{index:03d}", "text": f"Sample post number {index}"}
+                    for index in range(100)
+                )
+            shot = root / "shot.png"
+            Image.new("RGB", (10, 10)).save(shot)
+            base = dict(input=csv_path, topic="Example app", provider="gemini",
+                        output_dir=root / "reports", batch_size=25, allow_small=False,
+                        resume=False)
+            with patch("social_analysis.cli.create_provider", return_value=FakeProvider()):
+                run(argparse.Namespace(**base))
+            (root / "reports" / "report.md").unlink()
+            with patch("social_analysis.cli.create_provider") as create:
+                run(argparse.Namespace(**{**base, "report_only": True,
+                                          "evidence_image": [str(shot)]}))
+            create.assert_not_called()
+            report = (root / "reports" / "report.md").read_text()
+            self.assertIn("## Visualizations", report)
+            self.assertIn("![Sentiment distribution](charts/sentiment_distribution.png)", report)
+            self.assertIn("## Evidence of execution", report)
+            self.assertIn("../shot.png", report)
+            self.assertIn("100 of 100 evidence quotes (100.0%)", report)
+
     def test_assignment_run_rejects_fewer_than_100_posts(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

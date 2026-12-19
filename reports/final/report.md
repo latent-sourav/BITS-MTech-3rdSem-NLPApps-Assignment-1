@@ -129,7 +129,7 @@ Potential emergence compares topic counts in the earlier and later halves of ava
 - The most frequent theme is 'location and neighborhood' (32% of posts).
 - 76% of confidence scores are >= 0.95 (mean 0.93); self-reported confidence is poorly spread and should not be read as calibrated probability.
 - 4 Positive posts carry a negative/other/not-identifiable emotion (airbnb-31139264, airbnb-85894548, airbnb-260993608, airbnb-293633912) and should be spot-checked.
-- 100% of evidence quotes were found verbatim in the post text.
+- 199 of 200 evidence quotes (99.5%) were found verbatim in the post text; the rest (airbnb-280130301) are paraphrased or translated and should be read as unverified.
 
 ## Representative posts (input, model JSON, assessment)
 
@@ -327,8 +327,8 @@ How these phenomena affect LLM classification, and how this pipeline handles the
 
 ### Stress test on purpose-written hard posts
 
-| Post | Model sentiment | Model emotion | Model theme | Confidence |
-|---|---|---|---|---|
+| Post | Sentiment | Emotion | Theme | Conf. |
+|------------------------------|----------|----------|--------------------|-----|
 | Oh great, host cancelled 2 hrs before check-in. Love that for me 🙄 | Negative | frustration | host hospitality and communication | 0.95 |
 | just checked in 2 hrs early & the place is 😍🔥 #bestairbnb | Positive | excitement | overall experience | 0.95 |
 | ngl the decor slaps but the bed is mid af | Neutral | other | apartment quality and amenities | 0.75 |
@@ -366,6 +366,24 @@ Disagreements (candidates for error analysis):
 - `stress-02` theme: gold **check-in and access**, model **overall experience** (model evidence: “😍🔥 #bestairbnb”) — reviewer note: Emoji/hashtag carry the emotion
 - `stress-10` theme: gold **other**, model **overall experience** (model evidence: “Our trip got cancelled last minute 💔💔💔”) — reviewer note: Emoji-only emotion cue
 - `stress-12` theme: gold **apartment quality and amenities**, model **location and neighborhood** (model evidence: “wasn't expecting the view to be this good”) — reviewer note: 'LOL' used for surprise
+
+## Visualizations
+
+![Sentiment distribution](charts/sentiment_distribution.png)
+
+![Emotion distribution](charts/emotion_distribution.png)
+
+![Frequently discussed themes](charts/frequent_themes.png)
+
+![Sentiment by theme](charts/theme_sentiment.png)
+
+## Evidence of execution on the Prayogshala Virtual Lab
+
+Screenshots from the student's Prayogshala session (address bar cropped) showing the account, the full command, and the completed run.
+
+![Prayogshala evidence 1](../../docs/evidence/prayogshala_command_and_run.png)
+
+![Prayogshala evidence 2](../../docs/evidence/prayogshala_run_complete.png)
 
 ## Limitations
 
