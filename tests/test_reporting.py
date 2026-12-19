@@ -34,9 +34,13 @@ class ReportingTests(unittest.TestCase):
         self.challenge = {
             "overall_sentiment": "Negative",
             "emotions": ["excitement", "anger"],
+            "dominant_emotion": "anger",
+            "why_not_neutral_or_positive": "Severity outweighs praise.",
             "aspects": [
-                {"aspect": "interface", "sentiment": "Positive", "evidence": "cleaner"},
-                {"aspect": "payment", "sentiment": "Negative", "evidence": "crashing"},
+                {"aspect": "interface", "sentiment": "Positive", "emotion": "excitement",
+                 "evidence": "cleaner"},
+                {"aspect": "payment", "sentiment": "Negative", "emotion": "anger",
+                 "evidence": "crashing"},
             ],
             "confidence": 0.9,
             "justification": "The functional failures dominate.",
@@ -59,6 +63,46 @@ class ReportingTests(unittest.TestCase):
             summary["recurring_themes"],
             [{"theme": "cleanliness and location", "count": 2}],
         )
+
+    def test_recurring_concern_needs_two_negative_posts(self):
+        results = [
+            {**self.results[1], "post_id": "p1", "topic": "noise and comfort"},
+            {**self.results[1], "post_id": "p2", "topic": "noise and comfort"},
+        ]
+        summary = build_summary(self.posts, results)
+        self.assertEqual(summary["recurring_concerns"][0]["negative_post_count"], 2)
+        single = build_summary(self.posts, [self.results[0], self.results[1]])
+        self.assertEqual(single["recurring_concerns"], [])
+        self.assertEqual(len(single["single_mention_concerns"]), 1)
+
+    def test_report_contains_prompt_raw_response_evaluation_and_observations(self):
+        from social_analysis.evaluate import evaluate
+        with tempfile.TemporaryDirectory() as directory:
+            output_dir = Path(directory)
+            raw = json.dumps({"results": [{**self.results[0]}, {**self.results[1]}]})
+            record = {"operation": "posts:p1-p2", "prompt": "INSTR\nPosts JSON:\n[]",
+                      "response": raw}
+            (output_dir / "prompts_and_responses.jsonl").write_text(
+                json.dumps(record) + "\n" + json.dumps(
+                    {"operation": "challenge-post", "prompt": "CPROMPT", "response": "{}"}) + "\n",
+                encoding="utf-8")
+            gold = {"p1": {"sentiment": "Positive", "emotion": "joy", "theme": "", "notes": ""},
+                    "p2": {"sentiment": "Neutral", "emotion": "frustration", "theme": "",
+                           "notes": "mixed"}}
+            write_report(output_dir, self.posts, self.results, self.challenge, "fake", "m",
+                         {"topic": "T", "themes": ["a", "b"], "batch_size": 2,
+                          "dataset_notes": "# Source\nSome dataset",
+                          "cleaning_counts": {"rows_read": 2, "missing_text": 0,
+                                              "duplicates": 0, "included": 2},
+                          "evaluation": evaluate(self.results, gold)})
+            report = (output_dir / "report.md").read_text()
+            for needle in ("INSTR", "Some dataset", "Raw model response", "## Key observations",
+                           "gold **Neutral**", "Why not Neutral/mixed", "CPROMPT",
+                           "Sarcasm, slang"):
+                self.assertIn(needle, report)
+            self.assertIn("### Source", report)
+            self.assertNotIn("\n# Source", report)
+            self.assertTrue((output_dir / "evaluation.json").is_file())
 
     def test_writes_machine_readable_report_and_three_charts(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -83,7 +127,7 @@ class ReportingTests(unittest.TestCase):
             self.assertEqual(len(examples), 2)
             self.assertIn("text", examples[0])
             self.assertTrue((output_dir / "report.md").is_file())
-            self.assertEqual(len(list((output_dir / "charts").glob("*.png"))), 3)
+            self.assertEqual(len(list((output_dir / "charts").glob("*.png"))), 4)
 
 
 if __name__ == "__main__":

@@ -10,6 +10,7 @@ from pathlib import Path
 
 _URL = re.compile(r"(?:https?://|www\.)\S+", re.IGNORECASE)
 _MENTION = re.compile(r"(?<![\w@])@[\w]+", re.UNICODE)
+_HTML_TAG = re.compile(r"</?[A-Za-z][^<>]*>")
 _CONTROL = re.compile(r"[\u200b\u200e\u200f\ufeff]")
 _NULL_VALUES = {"", "na", "n/a", "null", "none", "nan"}
 
@@ -22,8 +23,9 @@ class Post:
 
 
 def clean_text(text: str) -> str:
-    """Remove URLs and mentions while retaining hashtags, emoji, and punctuation."""
+    """Remove HTML tags, URLs and mentions while retaining hashtags, emoji, and punctuation."""
     cleaned = html.unescape(text)
+    cleaned = _HTML_TAG.sub(" ", cleaned)
     cleaned = _URL.sub(" ", cleaned)
     cleaned = _MENTION.sub(" ", cleaned)
     cleaned = _CONTROL.sub("", cleaned)

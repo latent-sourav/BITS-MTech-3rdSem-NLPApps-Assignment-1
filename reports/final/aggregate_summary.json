@@ -1,109 +1,152 @@
 {
   "post_count": 200,
   "sentiment_counts": {
-    "Positive": 195,
+    "Positive": 196,
     "Negative": 2,
-    "Neutral": 3
+    "Neutral": 2
   },
   "dominant_sentiment": "Positive",
   "sentiment_percentages": {
     "Negative": 1.0,
-    "Neutral": 1.5,
-    "Positive": 97.5
+    "Neutral": 1.0,
+    "Positive": 98.0
   },
   "emotion_counts": {
-    "joy": 174,
-    "frustration": 4,
-    "excitement": 16,
-    "not identifiable": 4,
-    "other": 2
+    "joy": 184,
+    "frustration": 2,
+    "excitement": 8,
+    "other": 5,
+    "not identifiable": 1
   },
   "emotion_percentages": {
-    "excitement": 8.0,
-    "frustration": 2.0,
-    "joy": 87.0,
-    "not identifiable": 2.0,
-    "other": 1.0
+    "excitement": 4.0,
+    "frustration": 1.0,
+    "joy": 92.0,
+    "not identifiable": 0.5,
+    "other": 2.5
   },
   "dominant_emotion": "joy",
   "recurring_themes": [
     {
-      "theme": "cleanliness and location",
-      "count": 9
+      "theme": "location and neighborhood",
+      "count": 65
     },
     {
-      "theme": "host hospitality and location",
-      "count": 4
+      "theme": "host hospitality and communication",
+      "count": 40
     },
     {
-      "theme": "location and cleanliness",
-      "count": 4
+      "theme": "overall experience",
+      "count": 33
     },
     {
-      "theme": "host and neighborhood",
-      "count": 4
+      "theme": "apartment quality and amenities",
+      "count": 23
     },
     {
-      "theme": "apartment and location",
-      "count": 4
+      "theme": "cleanliness",
+      "count": 20
     },
     {
-      "theme": "apartment features and location",
-      "count": 3
+      "theme": "noise and comfort",
+      "count": 8
     },
     {
-      "theme": "apartment and host",
-      "count": 3
+      "theme": "check-in and access",
+      "count": 8
     },
     {
-      "theme": "location and noise",
-      "count": 3
-    },
-    {
-      "theme": "apartment features",
-      "count": 3
-    },
-    {
-      "theme": "cleanliness and host",
+      "theme": "price and value",
       "count": 2
+    },
+    {
+      "theme": "safety",
+      "count": 1
     }
   ],
-  "recurring_concerns": [
+  "theme_counts": {
+    "location and neighborhood": 65,
+    "host hospitality and communication": 40,
+    "overall experience": 33,
+    "apartment quality and amenities": 23,
+    "cleanliness": 20,
+    "noise and comfort": 8,
+    "check-in and access": 8,
+    "price and value": 2,
+    "safety": 1
+  },
+  "recurring_concerns": [],
+  "single_mention_concerns": [
     {
-      "theme": "neighborhood and comfort issues",
+      "theme": "location and neighborhood",
       "negative_post_count": 1
     },
     {
-      "theme": "cleanliness and broken furniture",
+      "theme": "cleanliness",
       "negative_post_count": 1
     }
+  ],
+  "theme_by_sentiment": {
+    "overall experience": {
+      "Positive": 33
+    },
+    "host hospitality and communication": {
+      "Positive": 40
+    },
+    "cleanliness": {
+      "Positive": 19,
+      "Negative": 1
+    },
+    "location and neighborhood": {
+      "Negative": 1,
+      "Positive": 63,
+      "Neutral": 1
+    },
+    "apartment quality and amenities": {
+      "Positive": 23
+    },
+    "noise and comfort": {
+      "Positive": 7,
+      "Neutral": 1
+    },
+    "price and value": {
+      "Positive": 2
+    },
+    "safety": {
+      "Positive": 1
+    },
+    "check-in and access": {
+      "Positive": 8
+    }
+  },
+  "confidence": {
+    "mean": 0.932,
+    "share_at_or_above_0.95": 0.755,
+    "share_below_0.7": 0.0
+  },
+  "evidence_verified_share": 0.995,
+  "positive_posts_with_unexpected_emotion": [
+    "airbnb-31139264",
+    "airbnb-85894548",
+    "airbnb-260993608",
+    "airbnb-293633912"
   ],
   "potentially_emerging_topics": [
     {
-      "theme": "cleanliness and location",
-      "earlier_half_count": 3,
+      "theme": "location and neighborhood",
+      "earlier_half_count": 22,
+      "later_half_count": 43
+    },
+    {
+      "theme": "check-in and access",
+      "earlier_half_count": 0,
+      "later_half_count": 8
+    },
+    {
+      "theme": "noise and comfort",
+      "earlier_half_count": 2,
       "later_half_count": 6
-    },
-    {
-      "theme": "location and host communication",
-      "earlier_half_count": 0,
-      "later_half_count": 2
-    },
-    {
-      "theme": "location and check-in",
-      "earlier_half_count": 0,
-      "later_half_count": 2
-    },
-    {
-      "theme": "location",
-      "earlier_half_count": 0,
-      "later_half_count": 2
-    },
-    {
-      "theme": "location and noise",
-      "earlier_half_count": 1,
-      "later_half_count": 2
     }
   ],
-  "emerging_topics_note": "Potential emergence compares topic counts in the earlier and later halves of available timestamped posts; it is descriptive, not a causal trend."
+  "emerging_topics_note": "Potential emergence compares topic counts in the earlier and later halves of available timestamped posts; it is descriptive, not a causal trend. Timestamps span 2014-2022, theme counts per half are small, and one LLM label per post is noisy, so treat these as hints to investigate, not as findings."
 }

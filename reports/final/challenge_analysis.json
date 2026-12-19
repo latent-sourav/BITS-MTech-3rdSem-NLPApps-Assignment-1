@@ -1,27 +1,35 @@
 {
   "overall_sentiment": "Negative",
   "emotions": [
-    "excited",
-    "furious",
-    "frustrated"
+    "frustration",
+    "anger",
+    "excitement"
   ],
+  "dominant_emotion": "anger",
   "aspects": [
     {
       "aspect": "interface",
       "sentiment": "Positive",
-      "evidence": "the interface looks much cleaner"
+      "emotion": "excitement",
+      "evidence": "the interface looks much cleaner",
+      "evidence_verified": true
     },
     {
       "aspect": "app stability",
       "sentiment": "Negative",
-      "evidence": "the app keeps crashing whenever I try to make a payment"
+      "emotion": "frustration",
+      "evidence": "the app keeps crashing whenever I try to make a payment",
+      "evidence_verified": true
     },
     {
-      "aspect": "support team",
+      "aspect": "customer support",
       "sentiment": "Negative",
-      "evidence": "The support team has not responded"
+      "emotion": "anger",
+      "evidence": "The support team has not responded, and I am honestly furious",
+      "evidence_verified": true
     }
   ],
-  "confidence": 0.95,
-  "justification": "Although the interface received positive feedback, the overall sentiment is negative because critical functionality issues (crashing during payments) and poor customer support caused the user to become 'furious', outweighing the initial praise."
+  "confidence": 0.98,
+  "justification": "The overall sentiment is Negative because critical functionality failures and unresponsiveness from customer support completely overshadow a minor aesthetic compliment.",
+  "why_not_neutral_or_positive": "It cannot be Neutral or Mixed because the severe failure of payment processing combined with complete lack of support and explicit declaration of anger ('furious') outweighs the initial positive remark about the interface."
 }

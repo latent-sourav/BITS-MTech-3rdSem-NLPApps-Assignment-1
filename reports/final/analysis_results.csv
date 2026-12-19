@@ -1,201 +1,201 @@
-post_id,sentiment,emotion,topic,evidence,confidence
-airbnb-15066586,Positive,joy,apartment features and stay,Wonderful stay- it was exactly what we needed.,0.9
-airbnb-21810844,Positive,joy,host hospitality and location,"The apartment is large, clean with many original features.",0.9
-airbnb-27434334,Positive,joy,apartment cleanliness and convenience,The apartment was very clean and convenient to downtown.,0.9
-airbnb-38893053,Negative,frustration,neighborhood and comfort issues,I wouldn't stay again. The flat also does not have air con,0.9
-airbnb-457366954464901293,Positive,joy,cleanliness and host,The place is clean and the host is very nice,1.0
-airbnb-695544085190177036,Negative,frustration,cleanliness and broken furniture,It was much dirtier in person and half the furniture was broken.,1.0
-airbnb-17665203,Positive,joy,apartment quality and host responsiveness,Could not have been happier.,1.0
-airbnb-18213336,Positive,joy,host hospitality and location,Terra was super welcoming and accommodating!,0.9
-airbnb-18641356,Positive,joy,location and cleanliness,"Muy bien ubicado, limpio y acogedor.",1.0
-airbnb-19110185,Positive,excitement,host and urban setting,my boyfriend and I enjoyed the urban setting and had a blast!,1.0
-airbnb-19235465,Positive,joy,apartment size and location,We had a good time there.,0.9
-airbnb-19761821,Positive,joy,host and apartment quality,I would highly recommend Terra and her executive suite.,1.0
-airbnb-19835853,Positive,joy,stay and parking,Our very short stay at Terra's was very nice.,0.9
-airbnb-20622110,Positive,joy,apartment cleanliness and host,I will stay here again the next time I'm in Albany!,1.0
-airbnb-20703385,Positive,joy,host and amenities,Terra was an excellent host.,1.0
-airbnb-21040844,Positive,joy,stay experience and location,"We had a marvelous stay, and Terra was a very accommodating host.",1.0
-airbnb-21138885,Positive,joy,apartment comfort and host hospitality,Would recommend to visitors to the Capital Region.,1.0
-airbnb-21329373,Positive,joy,host and apartment atmosphere,Terra was awesome!,1.0
-airbnb-22448483,Positive,joy,host and neighborhood,Terra is wonderfully sweet and helpful.,1.0
-airbnb-22743743,Positive,joy,property cleanliness and location,Terra was very welcoming and property was very neat and tidy.,1.0
-airbnb-23016025,Positive,joy,apartment features and location,"This is a wonderful, cute apartment in a fantastic location.",1.0
-airbnb-23038071,Positive,joy,communication and location,The apartment is immaculate and in a great location!,1.0
-airbnb-23165706,Positive,joy,building and host responsiveness,very comfortable... she was very responsive to our request,0.9
-airbnb-23329564,Positive,joy,apartment experience and parking,The apartment was great!,1.0
-airbnb-24022288,Positive,joy,location and kitchen,Would definitely stay here again if I come back to Albany.,1.0
-airbnb-24317066,Positive,joy,accommodation quality,"Fantastic place, fantastic host.",0.99
-airbnb-24371260,Positive,joy,great visit and location,We had a great visit! Terra was very welcoming and responsive...,0.98
-airbnb-24684113,Positive,joy,escape and apartment comfort,Staying at Terra's was the perfect escape we needed.,0.98
-airbnb-30052621,Positive,excitement,amenities and location,A++ AWESOME Place to stay in Albany.,0.99
-airbnb-30162469,Positive,joy,apartment and host,Terra's apartment is great -- it has everything you need,0.98
-airbnb-30472949,Positive,joy,location and space,The area was perfect and the space was lovely.,0.98
-airbnb-30748739,Positive,joy,cleanliness and location,"Clean, comfortable and well located.",0.98
-airbnb-30963305,Positive,joy,convenient location,"Terra's apartment is comfortable, functional, and centrally located",0.97
-airbnb-31139264,Positive,frustration,location and noise,"At night, it is loud, though.",0.85
-airbnb-31479152,Positive,joy,host responsiveness and parking,Terra was extremely easy and accommodating to work with.,0.98
-airbnb-31604605,Positive,joy,apartment features,"The flat was great... Clean, modern and had everything we needed.",0.98
-airbnb-31810774,Positive,joy,first-time experience and host,Terra clearly demonstrated that this business model works!,0.98
-airbnb-32072682,Positive,joy,host help and parking,Terra was great -- It was my first time using AirBnB,0.98
-airbnb-32354040,Positive,joy,host communication,Terra is great - very helpful and communicative.,0.98
-airbnb-34027454,Positive,joy,convenience and comfort,Very nice and convenient place to stay.,0.98
-airbnb-34756306,Positive,joy,host and convenience,Terra was an excellent host and her place was super convenient,0.98
-airbnb-34916499,Positive,excitement,amenities and surroundings,"Awesome place, very clean, wifi, TV, full kitchen.",0.99
-airbnb-35468060,Positive,joy,modern apartment and parking,the place was exactly as described and shown in the pictures,0.97
-airbnb-35749883,Positive,joy,character and location,Fantastic place with a lot of character!,0.96
-airbnb-35980555,Positive,joy,host and neighborhood,Terra was a fantastic host. Very accommodating and easy to contact.,0.98
-airbnb-36066543,Positive,joy,stay and host flexibility,We really enjoyed our stay at Terra's apartment,0.98
-airbnb-36354305,Positive,joy,bed comfort and remodeling,Terra was amazing and so was her place.,0.98
-airbnb-36465495,Positive,joy,overall stay,My stay at Terra's place was everything that I was looking for and more!,0.99
-airbnb-36774627,Positive,joy,cleanliness and location with noise note,The apartment was clean and comfortable. Excellent location,0.95
-airbnb-37086298,Positive,joy,amenities and nightlife,The apartment was clean and quite nice. It was so nice having access to the washer and dryer,0.98
-airbnb-38347381,Positive,joy,Accommodation quality and location,"Terra's place was clean, beautiful and perfectly located",1.0
-airbnb-38470625,Positive,joy,Location and overall experience,Great location and a wonderful experience overall!,1.0
-airbnb-38533079,Positive,joy,Host responsiveness and comfort,Terra was very responsive to my questions. She was a great host.,1.0
-airbnb-38712860,Positive,joy,Prime location and communication,Terra's place was wonderful. Located in a prime location,1.0
-airbnb-39405684,Positive,joy,Location and host coordination,Great location and easy coordinating w host,1.0
-airbnb-40340886,Positive,joy,Neighborhood and home feeling,I had a great experience and it's in a great neighborhood.,1.0
-airbnb-41712793,Positive,joy,"Host, parking, and location","Terra was a great host. Super easy checkin, easy access to private parking area, and great location",1.0
-airbnb-43340461,Positive,excitement,First-time Airbnb experience,This was my first time using Airbnb and thanks to Terra it won't be my last.,1.0
-airbnb-43435979,Positive,joy,Cleanliness and comfort,The apartment was very clean and comfortable. The bed was very cozy!,1.0
-airbnb-43885883,Positive,joy,Apartment appearance and host,"The apartment was stunning, Terra was an amazing host",1.0
-airbnb-43939692,Positive,joy,Location and cleanliness,Great location. Beautiful and clean apartment.,1.0
-airbnb-44506170,Positive,joy,Stay quality and location,This was a great stay. Location was surrounded by cafes and restaurants,1.0
-airbnb-45117311,Positive,joy,Overall experience and cleanliness,Overall excellent experience. Very clean apartment,1.0
-airbnb-45636788,Positive,joy,Workspace and cleanliness,"Apartment was lovely and clean. We worked from the apartment in the morning, wifi connection was strong",1.0
-airbnb-45803771,Positive,joy,Communication and check-in,Communication by text was super easy and check-in was seamless.,1.0
-airbnb-46431924,Positive,joy,Room and location,Nice room good location.,1.0
-airbnb-46633751,Positive,joy,Apartment beauty and host responsiveness,"What a great apartment, Terra was very quick to respond",1.0
-airbnb-47235394,Positive,joy,Stay enjoyment with minor noise note,"I enjoyed my time here. All in all, clean, secure, and comfortable.",0.9
-airbnb-47360283,Positive,joy,Apartment ambiance and location,I thoroughly enjoyed staying at Terra's apartment. It was centrally located,1.0
-airbnb-47483174,Positive,joy,Comfort and communication,Terra's place was very comfortable and clean. The communication worked perfectly,1.0
-airbnb-48066501,Positive,excitement,Host hospitality and historic charm,Exceeded our expectations.,1.0
-airbnb-48236755,Positive,joy,Location and pricing,Good location and fairy priced.,1.0
-airbnb-48978040,Positive,joy,Cleanliness and location,This place was great! Clean modern and right in fun Albany location!,1.0
-airbnb-49228816,Positive,joy,Host and convenient location,Terra was a great host and easy to communicate with. Her place is conveniently located,1.0
-airbnb-49429850,Positive,excitement,"Parking, cleanliness, and host","This place is legit. Parking spot was super convenient, everything was clean",1.0
-airbnb-49792440,Positive,joy,accommodation quality and host,this airbnb is a godsend. I would definitely rent again.,0.95
-airbnb-50464634,Positive,joy,apartment amenities,The apartment was great - fantastic space,0.95
-airbnb-50838966,Positive,joy,apartment and location,A really cute little apartment. Enjoyed our stay.,0.9
-airbnb-50977312,Positive,joy,host and neighborhood,"Loved the place, loved the neighborhood, and Terra was a great host",0.95
-airbnb-51026931,Positive,excitement,hosting and location,We LOVED her place and the location!,0.95
-airbnb-51113434,Positive,joy,apartment cleanliness and comfort,Loved this apartment. Very comfortable for 2 people. Everything spotless,0.95
-airbnb-52447287,Positive,joy,building and apartment aesthetics,"A beautiful apartment with really high ceilings, all in a gorgeous old building",0.95
-airbnb-52487305,Positive,joy,rental convenience and cleanliness,"Great 1 bedroom rental! Located in a great neighborhood. Cozy, clean",0.95
-airbnb-53522856,Positive,joy,host communication and location,"The apartment was very clean, private and the locale was central and convenient.",0.95
-airbnb-53670093,Positive,joy,apartment perfection and host,Terra's place was perfect! The neighborhood was really fun and in a great location.,0.95
-airbnb-53712728,Positive,joy,apartment size and kitchen,The apartment was perfect for 2 of us. The big kitchen was great,0.95
-airbnb-56760176,Positive,joy,cleanliness and location,Thank you for the great place. It was clean and comfortable. The location was very convenient.,0.95
-airbnb-56826960,Positive,joy,cleanliness and host responsiveness,The apartment was so clean and in super convenient location. Terra was absolutely phenomenal to work with,0.95
-airbnb-56998777,Positive,joy,location and space,Great location and a great space! Would definitely come back again.,0.95
-airbnb-57138174,Positive,joy,apartment and host,This was a very nice apartment in a decent part of town. Terra was a great host,0.9
-airbnb-57496078,Positive,joy,hospitality and experience,Such a great and hospitable experience! Terra is lovely,0.95
-airbnb-58527678,Positive,joy,location and host accommodation,Terras Place was awesome perfect location clean and simple,0.95
-airbnb-59269509,Positive,joy,cleanliness and host,Very neat and clean. Close to everything. Great host!,0.95
-airbnb-59456699,Positive,excitement,apartment charm and host,"Very cool, quaint apartment near everything in Albany. Terra was amazing",0.95
-airbnb-59623965,Positive,joy,apartment and location,"Great apartment, fantastic location. Well equipped",0.95
-airbnb-59662127,Positive,joy,host and location,"Terra was a very nice host and easy to communicate with. Her place is clean, spacious and ideally located",0.95
-airbnb-59867680,Positive,joy,location and cleanliness,"Terra's place was great! It was perfectly located, very clean and cool",0.95
-airbnb-60006987,Positive,joy,repeat stay and location,"Second time staying here. Great location, nice place, friendly host",0.95
-airbnb-60748314,Positive,joy,family-friendly stay and location,This apartment was an ideal stay for us... Terra was a great host,0.95
-airbnb-61264369,Positive,joy,apartment accuracy and neighborhood,Place was exactly like it is pictured and in the best part of town! One of the best places I've stayed,0.95
-airbnb-61339112,Positive,joy,host and stay,This is the second time I've stayed at Terra's place and it was just a good as the first.,1.0
-airbnb-61730901,Positive,joy,location and amenities,Terra's place was great and in a prime location.,1.0
-airbnb-61780282,Positive,joy,apartment and host,"Very cosy apartment, well situated, free parking facilities.",1.0
-airbnb-62281520,Positive,joy,stay experience,We met Terra and had a great conversation. It was our second time staying there.,1.0
-airbnb-63112687,Positive,joy,convenience and location,Our stay at this apartment was easy and convenient.,1.0
-airbnb-63610092,Positive,joy,amenities and host,I had an excellent stay here during my trip to Albany.,1.0
-airbnb-63849489,Positive,joy,host and area,Terra was awesome. She made sure every thing was all set and ready to go.,1.0
-airbnb-69525457,Positive,joy,location and host,Terra's place was great - perfect size for my boyfriend and me,1.0
-airbnb-70856253,Positive,joy,last-minute booking,Terra saved the day. The apartment was great and in a very cool historic property.,1.0
-airbnb-71108819,Positive,joy,accommodation experience,My visit here was nothing less than amazing.,1.0
-airbnb-71621020,Positive,joy,location and accessibility,Terra's place was exactly what my friend and I were looking for.,1.0
-airbnb-72146635,Positive,joy,location and cleanliness,Beautiful apt to stay in Albany.,1.0
-airbnb-72563972,Positive,joy,location and transit,Had a great stay at Terra's spot. Loved the location by the park,1.0
-airbnb-73838492,Positive,joy,location and check-in,Staying at Terra's place was great.,1.0
-airbnb-81541935,Positive,joy,short notice and location,Thankful to Terra. She responded to us on short notice,1.0
-airbnb-82463220,Positive,joy,host and neighborhood,Terra was a great host!,1.0
-airbnb-83371240,Positive,joy,convenience and parking,"Terra's apartment was a great, convenient place to stay within the city.",1.0
-airbnb-84661835,Positive,joy,host flexibility,"Terra was fantastic to work with, and the apartment was just as described.",1.0
-airbnb-85218998,Positive,excitement,first-time experience,This was my first Airbnb experience and it was super easy from start to finish!,1.0
-airbnb-85652429,Positive,joy,check-in and host,Nice place . Terra was very helpful and made checking in easy,1.0
-airbnb-85894548,Positive,not identifiable,apartment accessibility,The apartment is easy to access and is exactly as it appears in the listing.,1.0
-airbnb-87929233,Positive,joy,location,Terra was a great host and the apt was exactly as described. The best thing was the location,1.0
-airbnb-88581213,Positive,not identifiable,communication and space,Terra's communication was great in the weeks leading up to our stay,0.9
-airbnb-89455564,Positive,joy,general appreciation,great place and host!,1.0
-airbnb-89700697,Positive,not identifiable,apartment features,Nice apartment! Everything u need inside. Easy to check in/ check out,1.0
-airbnb-90504529,Positive,joy,host communication and space,Terra was great at communicating,0.95
-airbnb-123275073,Positive,joy,cleanliness and convenience,Awesome and clean space.,0.95
-airbnb-123938673,Positive,excitement,overall stay and location,Terra's place was a dream!,0.98
-airbnb-144394403,Positive,joy,cleanliness and coziness,"Terra's place was clean, cozy",0.95
-airbnb-146372642,Neutral,other,noise versus convenience,if you are not planning on staying out late it is very loud,0.85
-airbnb-192550576,Positive,joy,host hospitality and location,Terra is a fabulous host,0.98
-airbnb-193746754,Positive,joy,location and instructions,Great location!,0.95
-airbnb-194024902,Positive,joy,homey atmosphere and location,"Nice place, very homey",0.9
-airbnb-195275802,Positive,joy,neighborhood and cleanliness,A great apartment in a fun neighborhood.,0.95
-airbnb-196018107,Positive,excitement,apartment charm and amenities,What a great little place!,0.95
-airbnb-197037620,Positive,joy,location and check-in,Terra's apartment was great.,0.95
-airbnb-198806904,Positive,joy,location and comfort,fantastic location and extremely comfortable,0.98
-airbnb-199704467,Positive,joy,location and apartment quality,Location is great.,0.95
-airbnb-200776035,Positive,joy,space and lively neighborhood,Spacious and central to many places,0.95
-airbnb-201092572,Neutral,other,location and noise,Location is great but noisy avenue,0.85
-airbnb-201523488,Positive,joy,space and location,Great space and location,0.95
-airbnb-203205116,Positive,joy,first-time experience and location,it was a great experience,0.98
-airbnb-203665208,Positive,joy,accommodations,Charming accommodations.,0.95
-airbnb-205003065,Positive,joy,cleanliness and location,"This apartment is clean, cormfortable",0.95
-airbnb-206075879,Positive,joy,location and responsiveness,Nice place in a good location.,0.95
-airbnb-206457949,Positive,excitement,location and host communication,Perfect location!,0.98
-airbnb-206675694,Positive,joy,unique location and stay,"Great location, in an old police station.",0.95
-airbnb-206934585,Positive,joy,"location, comfort, and noise management",This place is in an awesome location,0.9
-airbnb-207601256,Positive,joy,overall satisfaction,We love this place,0.98
-airbnb-209924843,Positive,joy,"cleanliness, comfort, and location","The apartment was clean, comfortable",0.95
-airbnb-210287552,Positive,joy,Cleanliness and location,Nice clean place only a shot walk from the park,0.95
-airbnb-210851465,Positive,joy,Apartment space and host responsiveness,"Great, spacious apartment in a convenient location",0.95
-airbnb-212397100,Positive,joy,Apartment comfort and location,wish I could have stayed longer in Albany,0.95
-airbnb-212617186,Positive,excitement,Location and host communication,excellent place and excellent host,0.95
-airbnb-215252020,Positive,joy,Parking and convenience,Terra's place is awesome. Off street parking was wonderful.,0.95
-airbnb-215946040,Positive,joy,Check-in and cleanliness,Overall it was a great stay,0.95
-airbnb-216322914,Positive,joy,Location,Excellent place to stay in the heart of the city,0.95
-airbnb-216925747,Positive,joy,Location and quality,Nice place. Convenient location,0.95
-airbnb-217506963,Positive,joy,Location and coziness,"Great location, very cozy living room and kitchen",0.95
-airbnb-217925567,Positive,excitement,Overall stay experience,"Overall, a perfect stay in Albany",0.95
-airbnb-220460788,Positive,joy,property quality and location,over all it was a good place. Would stay again.,0.85
-airbnb-222050310,Positive,joy,accommodation style and location,We had a great stay!,0.95
-airbnb-224244642,Positive,joy,apartment features and location,It was a really nice stay!,0.95
-airbnb-224567386,Positive,joy,property comfort,This place is a gem.,0.95
-airbnb-225149398,Positive,joy,returning guest experience,My second time here... wonderful! :),0.98
-airbnb-226226963,Positive,joy,apartment amenities,It's a true home away from home.,0.95
-airbnb-226409130,Positive,joy,apartment and location,This is a cozy and fancy apartment. The location is great,0.95
-airbnb-227019867,Positive,joy,overall quality,Place was excellent !,0.98
-airbnb-228033142,Positive,joy,host communication and property,Great place and Terra was always available!,0.95
-airbnb-228187243,Positive,joy,host hospitality and location,Terra was an amazing host.,0.95
-airbnb-228973323,Positive,joy,Host communication and location,Terra was very quick to respond to our questions. Her space was very clean.,0.95
-airbnb-230685382,Positive,joy,Accommodation quality and hospitality,Terra’s place was more than I expected. My time there was perfect.,0.98
-airbnb-231120402,Positive,joy,Apartment features,This is a true 5-star find.,0.95
-airbnb-231487136,Positive,not identifiable,Location convenience and parking,Terra's place was very easy to access and the parking spot was a bonus for sure.,0.9
-airbnb-249063533,Positive,joy,Location and walkability,A lovely little space in a great location.,0.95
-airbnb-249706361,Positive,joy,Style and location,Very stylish place in a great location.,0.95
-airbnb-250032523,Positive,joy,Cleanliness and location,Great place- exactly what we expected.,0.95
-airbnb-251726807,Positive,joy,Cosiness and accessibility,Definitely a cute and cozy apartment.,0.95
-airbnb-255466915,Positive,joy,Location quality,Great place in a great Albany location,0.95
-airbnb-256290044,Positive,joy,Convenience and atmosphere,Nice and cozy spot close to night life food etc,0.95
-airbnb-258127798,Positive,joy,Location and noise,Excellent location! Very near many eclectic restaurants...,0.9
-airbnb-260993608,Positive,joy,Cleanliness and location,Overall a pleasant place to stay.,0.9
-airbnb-263318827,Positive,excitement,Location and amenities,Will definitely recommend to family and friends. Thanks Terra for the awesome accommodations.,0.95
-airbnb-266759836,Positive,joy,Accommodation quality,Very nice place with easy access.,0.95
-airbnb-270122209,Positive,joy,Overall stay and noise,Overall we had a really great time!,0.9
-airbnb-271507492,Positive,joy,Neighborhood and location,"Great place! Central, active neighborhood.",0.95
-airbnb-275288606,Positive,excitement,Apartment and location,"What a great apartment! Clean, historic, and walking distance...",0.95
-airbnb-280130301,Positive,joy,Check-in and parking,Check-in und die gesamte Organisation waren super.,0.9
-airbnb-281185037,Positive,joy,General satisfaction,Great place to stay!,0.95
-airbnb-282563056,Positive,joy,Apartment features and location,"Lovely, roomy apartment in an historic building located in the heart of Albany.",0.95
-airbnb-283355332,Positive,joy,accommodation quality and location,This is my favorite building to stay in when visiting Albany.,1.0
-airbnb-286598069,Positive,joy,parking and directions,Terra's place was great.,1.0
-airbnb-287010416,Positive,joy,cleanliness and location,"Nice spot, very clean. Great location in Albany.",1.0
-airbnb-288362621,Positive,joy,host communication and cleanliness,Would recommend this place to everyone.,1.0
-airbnb-288765282,Positive,joy,location and neighborhood,Home away in the heart of Albany.,0.95
-airbnb-291161892,Positive,joy,overall stay and host communication,We would absolutely stay here again when we are in Albany again!,1.0
-airbnb-293633912,Neutral,frustration,amenities and supplies,Would love to have some more expected supplies,0.85
-airbnb-295443124,Positive,joy,cleanliness and location,We had a great stay at Terra’s place!,1.0
-airbnb-297913580,Positive,joy,location and apartment features,Great location. Lots of places to eat and drink in walking distance,1.0
-airbnb-299264071,Positive,joy,appearance and location,Beautiful place and great location.,1.0
+post_id,sentiment,emotion,topic,evidence,evidence_verified,confidence
+airbnb-15066586,Positive,joy,overall experience,Wonderful stay- it was exactly what we needed.,True,0.85
+airbnb-21810844,Positive,joy,host hospitality and communication,Kenneth was quick to respond to our request. He left some supplies in the refrigerator and kindly showed us round downtown Albany.,True,0.9
+airbnb-27434334,Positive,joy,cleanliness,The apartment was very clean and convenient to downtown.,True,0.9
+airbnb-38893053,Negative,frustration,location and neighborhood,The flat is not in a good area... I wouldn't stay again.,True,0.9
+airbnb-457366954464901293,Positive,joy,cleanliness,The place is clean and the host is very nice,True,0.95
+airbnb-695544085190177036,Negative,frustration,cleanliness,It was much dirtier in person and half the furniture was broken.,True,0.95
+airbnb-17665203,Positive,joy,overall experience,We had a marvelous time staying at Terra's beautiful apartment in downtown Albany.,True,0.95
+airbnb-18213336,Positive,joy,host hospitality and communication,Terra was super welcoming and accommodating!,True,0.9
+airbnb-18641356,Positive,joy,location and neighborhood,"Muy bien ubicado, limpio y acogedor.",True,0.95
+airbnb-19110185,Positive,excitement,host hospitality and communication,"Terra was a great host, super informative, and flexible with our arrival time.",True,0.95
+airbnb-19235465,Positive,joy,apartment quality and amenities,The place is even bigger than on the photos.,True,0.9
+airbnb-19761821,Positive,joy,host hospitality and communication,Terra was an extremely accommodating host.,True,0.95
+airbnb-19835853,Positive,joy,overall experience,"We really liked the place, and the reserved parking was super helpful.",True,0.9
+airbnb-20622110,Positive,joy,cleanliness,"The apartment was clean, nice & convenient.",True,0.9
+airbnb-20703385,Positive,joy,host hospitality and communication,Terra was an excellent host. Easily accessible if needed.,True,0.95
+airbnb-21040844,Positive,joy,overall experience,"We had a marvelous stay, and Terra was a very accommodating host.",True,0.95
+airbnb-21138885,Positive,joy,apartment quality and amenities,Very comfortable apartment and super central to all the shops and restaurants on Lark St.,True,0.9
+airbnb-21329373,Positive,joy,host hospitality and communication,"Terra was awesome! She is very accommodating, sincere and helpful.",True,0.95
+airbnb-22448483,Positive,joy,host hospitality and communication,Terra is wonderfully sweet and helpful.,True,0.9
+airbnb-22743743,Positive,joy,cleanliness,Terra was very welcoming and property was very neat and tidy.,True,0.9
+airbnb-23016025,Positive,joy,location and neighborhood,"This is a wonderful, cute apartment in a fantastic location.",True,0.95
+airbnb-23038071,Positive,joy,host hospitality and communication,Terra was extremely flexible about our stay... She was great to communicate with,True,0.95
+airbnb-23165706,Positive,joy,apartment quality and amenities,This is a historical building and the apartment is newly renovated and very comfortable.,True,0.9
+airbnb-23329564,Positive,joy,overall experience,The apartment was great! My in-laws stayed for two nights while visiting and loved it.,True,0.95
+airbnb-24022288,Positive,joy,location and neighborhood,Very convenient location close to Empire State Plaza and downtown,True,0.9
+airbnb-24317066,Positive,joy,overall experience,"Fantastic place, fantastic host.",True,0.95
+airbnb-24371260,Positive,joy,overall experience,We had a great visit!,True,0.95
+airbnb-24684113,Positive,joy,overall experience,Staying at Terra's was the perfect escape we needed.,True,0.95
+airbnb-30052621,Positive,excitement,apartment quality and amenities,A++ AWESOME Place to stay in Albany. This apartment has all the amenities,True,0.95
+airbnb-30162469,Positive,joy,overall experience,Terra's apartment is great,True,0.95
+airbnb-30472949,Positive,joy,location and neighborhood,The area was perfect and the space was lovely.,True,0.95
+airbnb-30748739,Positive,joy,cleanliness,"Clean, comfortable and well located.",True,0.95
+airbnb-30963305,Positive,joy,location and neighborhood,"Terra's apartment is comfortable, functional, and centrally located",True,0.95
+airbnb-31139264,Positive,other,noise and comfort,"At night, it is loud, though. The bedroom is next to the patio of an animated bar",True,0.85
+airbnb-31479152,Positive,joy,host hospitality and communication,Terra was extremely easy and accommodating to work with.,True,0.95
+airbnb-31604605,Positive,joy,apartment quality and amenities,"The flat was great... Clean, modern and had everything we needed.",True,0.95
+airbnb-31810774,Positive,joy,host hospitality and communication,She is very responsive and warm. Made us feel like right at home.,True,0.95
+airbnb-32072682,Positive,joy,host hospitality and communication,Terra was great,True,0.95
+airbnb-32354040,Positive,joy,host hospitality and communication,Terra is great - very helpful and communicative.,True,0.95
+airbnb-34027454,Positive,joy,overall experience,Very nice and convenient place to stay.,True,0.95
+airbnb-34756306,Positive,joy,host hospitality and communication,Terra was an excellent host and her place was super convenient and comfortable.,True,0.95
+airbnb-34916499,Positive,excitement,apartment quality and amenities,"Awesome place, very clean, wifi, TV, full kitchen.",True,0.95
+airbnb-35468060,Positive,joy,overall experience,the place was exactly as described and shown in the pictures- very modern and very clean.,True,0.95
+airbnb-35749883,Positive,joy,overall experience,Fantastic place with a lot of character!,True,0.9
+airbnb-35980555,Positive,joy,host hospitality and communication,Terra was a fantastic host. Very accommodating and easy to contact.,True,0.95
+airbnb-36066543,Positive,joy,overall experience,"We really enjoyed our stay at Terra's apartment, the place is great as well as the location.",True,0.95
+airbnb-36354305,Positive,joy,host hospitality and communication,Terra was amazing and so was her place.,True,0.95
+airbnb-36465495,Positive,joy,overall experience,My stay at Terra's place was everything that I was looking for and more!,True,0.95
+airbnb-36774627,Positive,joy,cleanliness,The apartment was clean and comfortable.,True,0.95
+airbnb-37086298,Positive,joy,cleanliness,The apartment was clean and quite nice.,True,0.95
+airbnb-38347381,Positive,joy,location and neighborhood,perfectly located in central Albany,True,0.95
+airbnb-38470625,Positive,joy,overall experience,Great location and a wonderful experience overall!,True,0.95
+airbnb-38533079,Positive,joy,host hospitality and communication,Terra was very responsive to my questions.,True,0.95
+airbnb-38712860,Positive,joy,location and neighborhood,Located in a prime location,True,0.95
+airbnb-39405684,Positive,joy,location and neighborhood,Great location,True,0.9
+airbnb-40340886,Positive,joy,location and neighborhood,it's in a great neighborhood,True,0.95
+airbnb-41712793,Positive,joy,host hospitality and communication,Terra was a great host.,True,0.95
+airbnb-43340461,Positive,joy,host hospitality and communication,Terra was a fantastic host.,True,0.95
+airbnb-43435979,Positive,joy,cleanliness,The apartment was very clean and comfortable.,True,0.95
+airbnb-43885883,Positive,joy,apartment quality and amenities,The apartment was stunning,True,0.95
+airbnb-43939692,Positive,joy,location and neighborhood,Great location.,True,0.95
+airbnb-44506170,Positive,joy,location and neighborhood,Location was surrounded by cafes and restaurants,True,0.95
+airbnb-45117311,Positive,joy,overall experience,Overall excellent experience.,True,0.95
+airbnb-45636788,Positive,joy,apartment quality and amenities,wifi connection was strong and living room was a great space to work in,True,0.95
+airbnb-45803771,Positive,joy,host hospitality and communication,Communication by text was super easy and check-in was seamless,True,0.95
+airbnb-46431924,Positive,joy,location and neighborhood,good location,True,0.9
+airbnb-46633751,Positive,joy,apartment quality and amenities,"The apartment itself my husband and I fell in love with, it's very beautiful",True,0.95
+airbnb-47235394,Positive,joy,noise and comfort,"clean, secure, and comfortable",True,0.8
+airbnb-47360283,Positive,joy,location and neighborhood,centrally located,True,0.95
+airbnb-47483174,Positive,joy,cleanliness,Terra's place was very comfortable and clean.,True,0.95
+airbnb-48066501,Positive,joy,host hospitality and communication,Terra checked in throughout our stay and was warm and welcoming.,True,0.95
+airbnb-48236755,Positive,joy,price and value,Good location and fairy priced.,True,0.9
+airbnb-48978040,Positive,joy,location and neighborhood,right in fun Albany location!,True,0.95
+airbnb-49228816,Positive,joy,host hospitality and communication,Terra was a great host and easy to communicate with.,True,0.95
+airbnb-49429850,Positive,joy,apartment quality and amenities,"Parking spot was super convenient, everything was clean",True,0.95
+airbnb-49792440,Positive,joy,apartment quality and amenities,The apt itself had everything I could want or need.,True,0.9
+airbnb-50464634,Positive,joy,apartment quality and amenities,"The apartment was great - fantastic space, with soaps, shampoo, tea, coffee and cereal generously provided.",True,0.95
+airbnb-50838966,Positive,joy,cleanliness,"Clean, good restaurants nearby. Enjoyed our stay.",True,0.9
+airbnb-50977312,Positive,joy,host hospitality and communication,Terra was a great host and easy to communicate with.,True,0.95
+airbnb-51026931,Positive,excitement,location and neighborhood,We LOVED her place and the location!,True,0.95
+airbnb-51113434,Positive,joy,cleanliness,"Everything spotless, super comfortable bed, great shower",True,0.95
+airbnb-52447287,Positive,joy,apartment quality and amenities,"A beautiful apartment with really (like, noticeably) high ceilings, all in a gorgeous old building on a nice street.",True,0.95
+airbnb-52487305,Positive,joy,location and neighborhood,"Located in a great neighborhood. Cozy, clean and easy to communicate with the host.",True,0.95
+airbnb-53522856,Positive,joy,host hospitality and communication,Terra was communicative and helpful through checking in and out.,True,0.95
+airbnb-53670093,Positive,joy,overall experience,Terra's place was perfect!,True,0.95
+airbnb-53712728,Positive,joy,apartment quality and amenities,The big kitchen was great for cooking and had everything we needed.,True,0.95
+airbnb-56760176,Positive,joy,cleanliness,It was clean and comfortable. The location was very convenient.,True,0.95
+airbnb-56826960,Positive,joy,host hospitality and communication,Terra was absolutely phenomenal to work with,True,0.95
+airbnb-56998777,Positive,joy,location and neighborhood,Great location and a great space!,True,0.95
+airbnb-57138174,Positive,joy,host hospitality and communication,Terra was a great host and there were no issues getting the keys/etc.,True,0.85
+airbnb-57496078,Positive,excitement,host hospitality and communication,Such a great and hospitable experience! Terra is lovely,True,0.95
+airbnb-58527678,Positive,joy,apartment quality and amenities,clean and simple furnishings bed was super comfy,True,0.95
+airbnb-59269509,Positive,joy,cleanliness,Very neat and clean. Close to everything. Great host!,True,0.95
+airbnb-59456699,Positive,excitement,host hospitality and communication,"Terra was amazing, she was quick to respond & get us all setup.",True,0.95
+airbnb-59623965,Positive,joy,location and neighborhood,"Great apartment, fantastic location.",True,0.95
+airbnb-59662127,Positive,joy,host hospitality and communication,Terra was a very nice host and easy to communicate with.,True,0.95
+airbnb-59867680,Positive,joy,overall experience,Terra's place was great!,True,0.95
+airbnb-60006987,Positive,joy,location and neighborhood,"Great location, nice place, friendly host, and easy checkin/out.",True,0.95
+airbnb-60748314,Positive,joy,safety,We felt safe walking at night with our toddler.,True,0.95
+airbnb-61264369,Positive,joy,location and neighborhood,Place was exactly like it is pictured and in the best part of town!,True,0.95
+airbnb-61339112,Positive,joy,host hospitality and communication,She's an great and reliable host!,True,0.95
+airbnb-61730901,Positive,joy,location and neighborhood,Terra's place was great and in a prime location.,True,0.95
+airbnb-61780282,Positive,joy,apartment quality and amenities,"Very cosy apartment, well situated, free parking facilities.",True,0.95
+airbnb-62281520,Positive,joy,noise and comfort,The apartment is always nice to have some pizza and a good nights sleep.,True,0.9
+airbnb-63112687,Positive,joy,location and neighborhood,The apartment itself was a perfect location for our trip,True,0.95
+airbnb-63610092,Positive,joy,host hospitality and communication,Terra was very helpful and responded to my queries very fast.,True,0.95
+airbnb-63849489,Positive,joy,host hospitality and communication,Terra was awesome. She made sure every thing was all set and ready to go.,True,0.95
+airbnb-69525457,Positive,joy,location and neighborhood,Close to so many great things we were able to walk everywhere.,True,0.95
+airbnb-70856253,Positive,joy,location and neighborhood,The location is perfect; lots of food/cocktail/coffee options.,True,0.95
+airbnb-71108819,Positive,excitement,overall experience,My visit here was nothing less than amazing.,True,0.95
+airbnb-71621020,Positive,joy,check-in and access,Easily accessed and plenty to do within a short walking distance.,True,0.9
+airbnb-72146635,Positive,joy,location and neighborhood,"walking distance to lots of cute coffee shops, bars restaurants, and cool landmarks.",True,0.95
+airbnb-72563972,Positive,joy,location and neighborhood,Loved the location by the park and proximity to transportation.,True,0.95
+airbnb-73838492,Positive,joy,location and neighborhood,The apartment is comfortable and in a great location.,True,0.95
+airbnb-81541935,Positive,joy,location and neighborhood,Wonderful apartment and close to many of the sites we wanted to see.,True,0.95
+airbnb-82463220,Positive,joy,host hospitality and communication,Terra was a great host! She came to meet us upon arrival,True,0.95
+airbnb-83371240,Positive,joy,apartment quality and amenities,"It offers a very clean, comfortable environment as well as off-street parking.",True,0.95
+airbnb-84661835,Positive,joy,host hospitality and communication,Terra was fantastic to work with,True,0.95
+airbnb-85218998,Positive,excitement,price and value,the private off-street parking was a real plus.,True,0.9
+airbnb-85652429,Positive,joy,host hospitality and communication,Terra was very helpful and made checking in easy,True,0.95
+airbnb-85894548,Positive,not identifiable,check-in and access,The apartment is easy to access and is exactly as it appears in the listing.,True,0.85
+airbnb-87929233,Positive,joy,location and neighborhood,"The best thing was the location -- very close to restaurants, The Egg, the park",True,0.95
+airbnb-88581213,Positive,joy,host hospitality and communication,Terra's communication was great in the weeks leading up to our stay,True,0.95
+airbnb-89455564,Positive,joy,overall experience,great place and host!,True,0.95
+airbnb-89700697,Positive,joy,check-in and access,Easy to check in/ check out,True,0.95
+airbnb-90504529,Positive,joy,host hospitality and communication,"Terra was great at communicating, gave clear instructions and was very understanding",True,0.9
+airbnb-123275073,Positive,joy,apartment quality and amenities,Awesome and clean space. Very convenient and communication was great!,True,0.95
+airbnb-123938673,Positive,joy,overall experience,Terra's place was a dream!,True,0.95
+airbnb-144394403,Positive,joy,cleanliness,"Terra's place was clean, cozy, and just what we were looking for",True,0.95
+airbnb-146372642,Neutral,other,noise and comfort,There is a bar right outside the bedroom window so if you are not planning on staying out late it is very loud.,True,0.75
+airbnb-192550576,Positive,joy,host hospitality and communication,"Terra is a fabulous host, extremely communicative and attentive to guests needs",True,0.95
+airbnb-193746754,Positive,joy,location and neighborhood,Great location! Terra's instructions made for an easy experience.,True,0.95
+airbnb-194024902,Positive,joy,noise and comfort,"Nice place, very homey with ample books and dvds, comfortably furnish and very nice kitchen.",True,0.85
+airbnb-195275802,Positive,joy,location and neighborhood,A great apartment in a fun neighborhood.,True,0.85
+airbnb-196018107,Positive,joy,overall experience,"What a great little place! Clean, a bit quirky, great bed, comfy",True,0.95
+airbnb-197037620,Positive,joy,location and neighborhood,"The location was perfect, within walking distance to restaurants and nightlife",True,0.95
+airbnb-198806904,Positive,joy,location and neighborhood,Terra's place was in a fantastic location and extremely comfortable.,True,0.95
+airbnb-199704467,Positive,joy,location and neighborhood,Location is great.,True,0.95
+airbnb-200776035,Positive,joy,location and neighborhood,Spacious and central to many places to eat and grab a drink - lively neighborhood.,True,0.95
+airbnb-201092572,Neutral,other,location and neighborhood,Location is great but noisy avenue in front.,True,0.8
+airbnb-201523488,Positive,joy,location and neighborhood,Great space and location for our overnight trip to Albany.,True,0.95
+airbnb-203205116,Positive,joy,overall experience,This is my first time using Airbnb and it was a great experience.,True,0.95
+airbnb-203665208,Positive,joy,overall experience,"Charming accommodations. Comfortable, easy stay. Great location.",True,0.95
+airbnb-205003065,Positive,joy,cleanliness,"This apartment is clean, cormfortable, and close to plenty of great restaurants.",True,0.95
+airbnb-206075879,Positive,joy,location and neighborhood,Nice place in a good location. Everything as described and Terra was very responsive.,True,0.95
+airbnb-206457949,Positive,joy,location and neighborhood,Perfect location! The place was centrally located for all we wanted to do.,True,0.95
+airbnb-206675694,Positive,joy,location and neighborhood,"Great location, in an old police station. We loved our stay",True,0.95
+airbnb-206934585,Positive,joy,location and neighborhood,"This place is in an awesome location, around the corner from our favorite restaurants",True,0.8
+airbnb-207601256,Positive,joy,overall experience,We love this place and hope to return yet again.,True,0.95
+airbnb-209924843,Positive,joy,cleanliness,"The apartment was clean, comfortable and located near fun bars/restaurants.",True,0.95
+airbnb-210287552,Positive,joy,location and neighborhood,Nice clean place only a shot walk from the park,True,0.9
+airbnb-210851465,Positive,joy,location and neighborhood,"Great, spacious apartment in a convenient location",True,0.9
+airbnb-212397100,Positive,joy,noise and comfort,The bed was the comfiest I've slept in at an Airbnb,True,0.95
+airbnb-212617186,Positive,joy,location and neighborhood,Location absolutely fantastic if you are seeing anything at the Egg,True,0.95
+airbnb-215252020,Positive,joy,overall experience,Terra's place is awesome,True,0.95
+airbnb-215946040,Positive,joy,check-in and access,Easy check-in process,True,0.95
+airbnb-216322914,Positive,joy,location and neighborhood,Excellent place to stay in the heart of the city,True,0.9
+airbnb-216925747,Positive,joy,location and neighborhood,Convenient location,True,0.85
+airbnb-217506963,Positive,joy,location and neighborhood,"Great location, very cozy living room and kitchen",True,0.95
+airbnb-217925567,Positive,joy,overall experience,"Overall, a perfect stay in Albany",True,0.95
+airbnb-220460788,Positive,joy,overall experience,over all it was a good place,True,0.85
+airbnb-222050310,Positive,joy,location and neighborhood,"The location was perfect, and it was a short walk to tons of restaurants and bars",True,0.95
+airbnb-224244642,Positive,joy,location and neighborhood,location is perfect,True,0.95
+airbnb-224567386,Positive,joy,overall experience,This place is a gem,True,0.95
+airbnb-225149398,Positive,joy,overall experience,wonderful! :),True,0.95
+airbnb-226226963,Positive,joy,apartment quality and amenities,"Terra's place is spacious, clean and has everything you need",True,0.95
+airbnb-226409130,Positive,joy,location and neighborhood,"The location is great, walking distance to downtown",True,0.95
+airbnb-227019867,Positive,joy,overall experience,Place was excellent !,True,0.95
+airbnb-228033142,Positive,joy,host hospitality and communication,Great place and Terra was always available!,True,0.95
+airbnb-228187243,Positive,joy,host hospitality and communication,Terra was an amazing host. She was very responsive,True,0.95
+airbnb-228973323,Positive,joy,cleanliness,Her space was very clean,True,0.95
+airbnb-230685382,Positive,joy,overall experience,My time there was perfect,True,0.95
+airbnb-231120402,Positive,joy,apartment quality and amenities,This is a true 5-star find,True,0.95
+airbnb-231487136,Positive,joy,check-in and access,Terra's place was very easy to access and the parking spot was a bonus,True,0.9
+airbnb-249063533,Positive,joy,location and neighborhood,A lovely little space in a great location,True,0.95
+airbnb-249706361,Positive,joy,location and neighborhood,Very stylish place in a great location,True,0.95
+airbnb-250032523,Positive,joy,location and neighborhood,"Clean, perfect location to bars, restsurants & tourist attractions",True,0.95
+airbnb-251726807,Positive,joy,apartment quality and amenities,Definitely a cute and cozy apartment,True,0.9
+airbnb-255466915,Positive,joy,location and neighborhood,Great place in a great Albany location,True,0.95
+airbnb-256290044,Positive,joy,location and neighborhood,Nice and cozy spot close to night life food etc,True,0.9
+airbnb-258127798,Positive,joy,location and neighborhood,Excellent location!,True,0.9
+airbnb-260993608,Positive,other,noise and comfort,Overall a pleasant place to stay.,True,0.8
+airbnb-263318827,Positive,joy,location and neighborhood,I love that its in the exact location I needed.,True,0.95
+airbnb-266759836,Positive,joy,check-in and access,Very nice place with easy access.,True,0.9
+airbnb-270122209,Positive,joy,noise and comfort,Overall we had a really great time!,True,0.85
+airbnb-271507492,Positive,joy,location and neighborhood,"Great place! Central, active neighborhood.",True,0.9
+airbnb-275288606,Positive,joy,location and neighborhood,The location allowed to enjoy Albany in a way we never have before.,True,0.9
+airbnb-280130301,Positive,joy,check-in and access,Check-in and the gesamte Organisation waren super.,False,0.85
+airbnb-281185037,Positive,joy,overall experience,Great place to stay!,True,0.95
+airbnb-282563056,Positive,joy,apartment quality and amenities,"Lovely, roomy apartment",True,0.95
+airbnb-283355332,Positive,joy,location and neighborhood,The location can't be beat.,True,0.95
+airbnb-286598069,Positive,joy,check-in and access,Directions were very clear and the parking space was a huge plus,True,0.95
+airbnb-287010416,Positive,joy,cleanliness,"Nice spot, very clean. Great location in Albany.",True,0.95
+airbnb-288362621,Positive,joy,host hospitality and communication,Terra was exceptionally quick with her replies and instructions regarding entry.,True,0.95
+airbnb-288765282,Positive,joy,location and neighborhood,Home away in the heart of Albany.,True,0.9
+airbnb-291161892,Positive,joy,location and neighborhood,The location was great in a cool part of the city.,True,0.95
+airbnb-293633912,Positive,other,apartment quality and amenities,Perfect location.,True,0.75
+airbnb-295443124,Positive,joy,cleanliness,It was very clean and centrally located next to restaurants and bars.,True,0.95
+airbnb-297913580,Positive,joy,location and neighborhood,Great location.,True,0.95
+airbnb-299264071,Positive,joy,location and neighborhood,Beautiful place and great location.,True,0.95

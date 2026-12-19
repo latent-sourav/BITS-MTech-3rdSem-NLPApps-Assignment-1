@@ -1,0 +1,93 @@
+{
+  "labelled_posts": 14,
+  "matched_posts": 14,
+  "metrics": {
+    "sentiment": {
+      "compared": 14,
+      "agreed": 13,
+      "accuracy": 0.929
+    },
+    "emotion": {
+      "compared": 14,
+      "agreed": 10,
+      "accuracy": 0.714
+    },
+    "theme": {
+      "compared": 12,
+      "agreed": 9,
+      "accuracy": 0.75
+    }
+  },
+  "sentiment_confusion": {
+    "gold=Negative -> model=Negative": 6,
+    "gold=Neutral -> model=Neutral": 3,
+    "gold=Positive -> model=Neutral": 1,
+    "gold=Positive -> model=Positive": 4
+  },
+  "disagreements": [
+    {
+      "post_id": "stress-06",
+      "field": "sentiment",
+      "gold": "Positive",
+      "model": "Neutral",
+      "evidence": "Not bad.",
+      "note": "Very short; understatement"
+    },
+    {
+      "post_id": "stress-04",
+      "field": "emotion",
+      "gold": "uncertainty",
+      "model": "frustration",
+      "evidence": "cleaning fee went up AGAIN lol",
+      "note": "Abbreviations 'tbh','idk'; 'lol' is not amusement"
+    },
+    {
+      "post_id": "stress-06",
+      "field": "emotion",
+      "gold": "not identifiable",
+      "model": "other",
+      "evidence": "Not bad.",
+      "note": "Very short; understatement"
+    },
+    {
+      "post_id": "stress-09",
+      "field": "emotion",
+      "gold": "not identifiable",
+      "model": "other",
+      "evidence": "I don't hate it",
+      "note": "Negated negative = lukewarm"
+    },
+    {
+      "post_id": "stress-14",
+      "field": "emotion",
+      "gold": "joy",
+      "model": "excitement",
+      "evidence": "the apartment is fire 🔥",
+      "note": "Slang 'fire'; 'cringe' applies to the photos only"
+    },
+    {
+      "post_id": "stress-02",
+      "field": "theme",
+      "gold": "check-in and access",
+      "model": "overall experience",
+      "evidence": "😍🔥 #bestairbnb",
+      "note": "Emoji/hashtag carry the emotion"
+    },
+    {
+      "post_id": "stress-10",
+      "field": "theme",
+      "gold": "other",
+      "model": "overall experience",
+      "evidence": "Our trip got cancelled last minute 💔💔💔",
+      "note": "Emoji-only emotion cue"
+    },
+    {
+      "post_id": "stress-12",
+      "field": "theme",
+      "gold": "apartment quality and amenities",
+      "model": "location and neighborhood",
+      "evidence": "wasn't expecting the view to be this good",
+      "note": "'LOL' used for surprise"
+    }
+  ]
+}

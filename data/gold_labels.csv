@@ -1,0 +1,33 @@
+post_id,sentiment,emotion,theme,notes
+airbnb-15066586,Positive,joy,apartment quality and amenities,"Minor complaints (internet, street noise) but concludes 'wonderful stay'"
+airbnb-38893053,Negative,frustration,noise and comfort,"Would not stay again; no AC, safety caveat"
+airbnb-695544085190177036,Negative,frustration,cleanliness,Dirty and broken furniture
+airbnb-19110185,Positive,excitement,host hospitality and communication,"'had a blast'"
+airbnb-22448483,Positive,joy,host hospitality and communication,
+airbnb-24684113,Positive,joy,apartment quality and amenities,
+airbnb-31139264,Positive,joy,,"Mixed: praise plus late-night bar noise; overall positive. Theme ambiguous so left blank"
+airbnb-31810774,Positive,joy,host hospitality and communication,
+airbnb-36066543,Positive,joy,overall experience,
+airbnb-39405684,Positive,joy,location and neighborhood,
+airbnb-45636788,Positive,joy,apartment quality and amenities,
+airbnb-48978040,Positive,joy,overall experience,
+airbnb-52447287,Positive,joy,apartment quality and amenities,
+airbnb-57496078,Positive,joy,host hospitality and communication,
+airbnb-61264369,Positive,joy,location and neighborhood,
+airbnb-70856253,Positive,joy,host hospitality and communication,
+airbnb-84661835,Positive,joy,host hospitality and communication,
+airbnb-85894548,Positive,not identifiable,check-in and access,Mild factual approval; no clear emotion
+airbnb-88581213,Positive,joy,host hospitality and communication,
+airbnb-89700697,Positive,joy,apartment quality and amenities,
+airbnb-123275073,Positive,joy,cleanliness,
+airbnb-146372642,Neutral,other,noise and comfort,"Genuinely mixed: loud bar vs clean/comfortable/great location (arguable)"
+airbnb-197037620,Positive,joy,location and neighborhood,
+airbnb-201092572,Neutral,other,location and neighborhood,"Mixed: great location but noisy avenue"
+airbnb-206075879,Positive,joy,overall experience,
+airbnb-212617186,Positive,joy,location and neighborhood,
+airbnb-224244642,Positive,joy,location and neighborhood,
+airbnb-230685382,Positive,joy,apartment quality and amenities,
+airbnb-231487136,Positive,not identifiable,location and neighborhood,Mild approval
+airbnb-258127798,Positive,joy,location and neighborhood,"'A bit noisy, but very central'"
+airbnb-282563056,Positive,joy,apartment quality and amenities,
+airbnb-293633912,Neutral,other,apartment quality and amenities,"Perfect location, wishes for supplies; mild, not frustration"

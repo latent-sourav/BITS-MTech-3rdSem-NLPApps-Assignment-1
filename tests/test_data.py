@@ -13,6 +13,9 @@ class CleanTextTests(unittest.TestCase):
             "Nice work ! See #Launch 🚀",
         )
 
+    def test_strips_html_tags_but_keeps_less_than_heart(self):
+        self.assertEqual(clean_text("Nice.<br/>Clean <b>room</b> <3"), "Nice. Clean room <3")
+
     def test_load_posts_counts_missing_and_duplicate_rows(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "posts.csv"

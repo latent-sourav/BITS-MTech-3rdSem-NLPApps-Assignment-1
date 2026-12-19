@@ -19,10 +19,12 @@ Airbnb — guest opinions about accommodation, location, cleanliness, hosts, ame
 
 The data was downloaded from the publicly downloadable Inside Airbnb review snapshot. The project filters the detailed review file to:
 
-- 200 unique, nonblank English-oriented reviews;
+- 200 unique, nonblank reviews selected with an English-oriented heuristic (a few non-English reviews, e.g. German and Spanish, still passed the filter and are kept as-is);
 - text between 20 and 500 characters;
 - at least 95% ASCII characters;
 - one row per unique case-insensitive cleaned text.
+
+HTML tags such as `<br/>` present in some reviews are removed by the cleaning step.
 
 The review text is stored in `data/posts.csv` with `post_id`, `created_at`, and `text`.
 

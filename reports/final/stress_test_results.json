@@ -1,0 +1,128 @@
+[
+  {
+    "post_id": "stress-01",
+    "sentiment": "Negative",
+    "emotion": "frustration",
+    "topic": "host hospitality and communication",
+    "evidence": "host cancelled 2 hrs before check-in",
+    "evidence_verified": true,
+    "confidence": 0.95
+  },
+  {
+    "post_id": "stress-02",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "overall experience",
+    "evidence": "😍🔥 #bestairbnb",
+    "evidence_verified": true,
+    "confidence": 0.95
+  },
+  {
+    "post_id": "stress-03",
+    "sentiment": "Neutral",
+    "emotion": "other",
+    "topic": "apartment quality and amenities",
+    "evidence": "the decor slaps but the bed is mid af",
+    "evidence_verified": true,
+    "confidence": 0.75
+  },
+  {
+    "post_id": "stress-04",
+    "sentiment": "Negative",
+    "emotion": "frustration",
+    "topic": "price and value",
+    "evidence": "cleaning fee went up AGAIN lol",
+    "evidence_verified": true,
+    "confidence": 0.8
+  },
+  {
+    "post_id": "stress-05",
+    "sentiment": "Positive",
+    "emotion": "joy",
+    "topic": "host hospitality and communication",
+    "evidence": "Host replied in 5 mins. impressed 👏",
+    "evidence_verified": true,
+    "confidence": 0.95
+  },
+  {
+    "post_id": "stress-06",
+    "sentiment": "Neutral",
+    "emotion": "other",
+    "topic": "overall experience",
+    "evidence": "Not bad.",
+    "evidence_verified": true,
+    "confidence": 0.6
+  },
+  {
+    "post_id": "stress-07",
+    "sentiment": "Negative",
+    "emotion": "frustration",
+    "topic": "check-in and access",
+    "evidence": "3 hrs waiting for the key",
+    "evidence_verified": true,
+    "confidence": 0.9
+  },
+  {
+    "post_id": "stress-08",
+    "sentiment": "Negative",
+    "emotion": "frustration",
+    "topic": "apartment quality and amenities",
+    "evidence": "Is the wifi down for anyone else?? can't WFH",
+    "evidence_verified": true,
+    "confidence": 0.85
+  },
+  {
+    "post_id": "stress-09",
+    "sentiment": "Neutral",
+    "emotion": "other",
+    "topic": "overall experience",
+    "evidence": "I don't hate it",
+    "evidence_verified": true,
+    "confidence": 0.65
+  },
+  {
+    "post_id": "stress-10",
+    "sentiment": "Negative",
+    "emotion": "sadness",
+    "topic": "overall experience",
+    "evidence": "Our trip got cancelled last minute 💔💔💔",
+    "evidence_verified": true,
+    "confidence": 0.95
+  },
+  {
+    "post_id": "stress-11",
+    "sentiment": "Neutral",
+    "emotion": "not identifiable",
+    "topic": "check-in and access",
+    "evidence": "Check-in is 3pm. Lockbox code sent.",
+    "evidence_verified": true,
+    "confidence": 1.0
+  },
+  {
+    "post_id": "stress-12",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "location and neighborhood",
+    "evidence": "wasn't expecting the view to be this good",
+    "evidence_verified": true,
+    "confidence": 0.9
+  },
+  {
+    "post_id": "stress-13",
+    "sentiment": "Negative",
+    "emotion": "frustration",
+    "topic": "apartment quality and amenities",
+    "evidence": "the AC broke again",
+    "evidence_verified": true,
+    "confidence": 0.95
+  },
+  {
+    "post_id": "stress-14",
+    "sentiment": "Positive",
+    "emotion": "excitement",
+    "topic": "apartment quality and amenities",
+    "evidence": "the apartment is fire 🔥",
+    "evidence_verified": true,
+    "confidence": 0.9
+  }
+]

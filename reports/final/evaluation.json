@@ -1,0 +1,141 @@
+{
+  "labelled_posts": 32,
+  "matched_posts": 32,
+  "metrics": {
+    "sentiment": {
+      "compared": 32,
+      "agreed": 31,
+      "accuracy": 0.969
+    },
+    "emotion": {
+      "compared": 32,
+      "agreed": 29,
+      "accuracy": 0.906
+    },
+    "theme": {
+      "compared": 31,
+      "agreed": 21,
+      "accuracy": 0.677
+    }
+  },
+  "sentiment_confusion": {
+    "gold=Negative -> model=Negative": 2,
+    "gold=Neutral -> model=Neutral": 2,
+    "gold=Neutral -> model=Positive": 1,
+    "gold=Positive -> model=Positive": 27
+  },
+  "disagreements": [
+    {
+      "post_id": "airbnb-293633912",
+      "field": "sentiment",
+      "gold": "Neutral",
+      "model": "Positive",
+      "evidence": "Perfect location.",
+      "note": "Perfect location, wishes for supplies; mild, not frustration"
+    },
+    {
+      "post_id": "airbnb-31139264",
+      "field": "emotion",
+      "gold": "joy",
+      "model": "other",
+      "evidence": "At night, it is loud, though. The bedroom is next to the patio of an animated bar",
+      "note": "Mixed: praise plus late-night bar noise; overall positive. Theme ambiguous so left blank"
+    },
+    {
+      "post_id": "airbnb-57496078",
+      "field": "emotion",
+      "gold": "joy",
+      "model": "excitement",
+      "evidence": "Such a great and hospitable experience! Terra is lovely",
+      "note": ""
+    },
+    {
+      "post_id": "airbnb-231487136",
+      "field": "emotion",
+      "gold": "not identifiable",
+      "model": "joy",
+      "evidence": "Terra's place was very easy to access and the parking spot was a bonus",
+      "note": "Mild approval"
+    },
+    {
+      "post_id": "airbnb-15066586",
+      "field": "theme",
+      "gold": "apartment quality and amenities",
+      "model": "overall experience",
+      "evidence": "Wonderful stay- it was exactly what we needed.",
+      "note": "Minor complaints (internet, street noise) but concludes 'wonderful stay'"
+    },
+    {
+      "post_id": "airbnb-38893053",
+      "field": "theme",
+      "gold": "noise and comfort",
+      "model": "location and neighborhood",
+      "evidence": "The flat is not in a good area... I wouldn't stay again.",
+      "note": "Would not stay again; no AC, safety caveat"
+    },
+    {
+      "post_id": "airbnb-24684113",
+      "field": "theme",
+      "gold": "apartment quality and amenities",
+      "model": "overall experience",
+      "evidence": "Staying at Terra's was the perfect escape we needed.",
+      "note": ""
+    },
+    {
+      "post_id": "airbnb-48978040",
+      "field": "theme",
+      "gold": "overall experience",
+      "model": "location and neighborhood",
+      "evidence": "right in fun Albany location!",
+      "note": ""
+    },
+    {
+      "post_id": "airbnb-70856253",
+      "field": "theme",
+      "gold": "host hospitality and communication",
+      "model": "location and neighborhood",
+      "evidence": "The location is perfect; lots of food/cocktail/coffee options.",
+      "note": ""
+    },
+    {
+      "post_id": "airbnb-89700697",
+      "field": "theme",
+      "gold": "apartment quality and amenities",
+      "model": "check-in and access",
+      "evidence": "Easy to check in/ check out",
+      "note": ""
+    },
+    {
+      "post_id": "airbnb-123275073",
+      "field": "theme",
+      "gold": "cleanliness",
+      "model": "apartment quality and amenities",
+      "evidence": "Awesome and clean space. Very convenient and communication was great!",
+      "note": ""
+    },
+    {
+      "post_id": "airbnb-206075879",
+      "field": "theme",
+      "gold": "overall experience",
+      "model": "location and neighborhood",
+      "evidence": "Nice place in a good location. Everything as described and Terra was very responsive.",
+      "note": ""
+    },
+    {
+      "post_id": "airbnb-230685382",
+      "field": "theme",
+      "gold": "apartment quality and amenities",
+      "model": "overall experience",
+      "evidence": "My time there was perfect",
+      "note": ""
+    },
+    {
+      "post_id": "airbnb-231487136",
+      "field": "theme",
+      "gold": "location and neighborhood",
+      "model": "check-in and access",
+      "evidence": "Terra's place was very easy to access and the parking spot was a bonus",
+      "note": "Mild approval"
+    }
+  ]
+}

@@ -13,12 +13,14 @@ from typing import Any
 from dotenv import load_dotenv
 
 from .analysis import (
+    DEFAULT_THEMES,
     analyze_challenge,
     build_challenge_prompt,
     build_posts_prompt,
     classify_posts,
 )
 from .data import Post, load_posts
+from .evaluate import evaluate, load_gold
 from .providers import ProviderError, create_provider
 from .reporting import write_report
 
@@ -60,6 +62,31 @@ def _parser() -> argparse.ArgumentParser:
     parser.add_argument("--output-dir", type=Path, default=Path("reports"))
     parser.add_argument("--batch-size", type=int, default=25)
     parser.add_argument(
+        "--min-interval", type=float,
+        default=float(os.getenv("LLM_MIN_INTERVAL", "6")),
+        help="Minimum seconds between API requests (free-tier RPM limiter; default 6, "
+             "i.e. <=10 requests/minute). Use 0 to disable, or raise it (e.g. 15) if you "
+             "still hit HTTP 429.",
+    )
+    parser.add_argument(
+        "--themes-file", type=Path, default=None,
+        help="Text file with one allowed theme per line (default: built-in generic taxonomy).",
+    )
+    parser.add_argument(
+        "--gold", type=Path, default=None,
+        help="CSV (post_id,sentiment,emotion,theme,notes) of hand labels to score against.",
+    )
+    parser.add_argument(
+        "--stress-input", type=Path, default=None,
+        help="CSV of hard posts (sarcasm, emoji, slang) classified in one extra batch.",
+    )
+    parser.add_argument("--stress-gold", type=Path, default=None,
+                        help="Expected labels for --stress-input.")
+    parser.add_argument(
+        "--dataset-notes", type=Path, default=None,
+        help="Markdown file with dataset provenance, embedded in the report.",
+    )
+    parser.add_argument(
         "--allow-small",
         action="store_true",
         help="Allow fewer than 100 usable posts (for smoke tests only).",
@@ -77,6 +104,12 @@ def run(args: argparse.Namespace) -> None:
         raise ValueError("--topic must not be empty.")
     if not 1 <= args.batch_size <= 25:
         raise ValueError("--batch-size must be between 1 and 25.")
+    themes = list(DEFAULT_THEMES)
+    if getattr(args, "themes_file", None):
+        themes = [line.strip() for line in args.themes_file.read_text(encoding="utf-8")
+                  .splitlines() if line.strip()]
+        if len(themes) < 2:
+            raise ValueError("--themes-file must list at least two themes.")
     posts, cleaning_counts = load_posts(args.input)
     if len(posts) < 100 and not args.allow_small:
         raise ValueError(
@@ -85,6 +118,11 @@ def run(args: argparse.Namespace) -> None:
         )
 
     provider = create_provider(args.provider)
+    min_interval = getattr(args, "min_interval", None)
+    if min_interval is not None:
+        if min_interval < 0:
+            raise ValueError("--min-interval must be >= 0.")
+        provider.min_interval = min_interval
     args.output_dir.mkdir(parents=True, exist_ok=True)
     state_path = args.output_dir / "run_state.json"
     metadata = {
@@ -133,6 +171,7 @@ def run(args: argparse.Namespace) -> None:
             provider,
             args.topic.strip(),
             batch,
+            themes=themes,
             on_response=lambda prompt, response: _append_transcript(
                 transcripts_path, prompt, response, provider.name, provider.model, operation
             ),
@@ -155,8 +194,34 @@ def run(args: argparse.Namespace) -> None:
             "challenge-post",
         ),
     )
-    write_report(args.output_dir, posts, completed, challenge, provider.name, provider.model)
-    _write_json(args.output_dir / "post_cleaning_metadata.json", cleaning_counts)
+    context: dict[str, Any] = {
+        "topic": args.topic.strip(),
+        "cleaning_counts": cleaning_counts,
+        "batch_size": args.batch_size,
+        "themes": themes,
+    }
+    if getattr(args, "dataset_notes", None):
+        context["dataset_notes"] = args.dataset_notes.read_text(encoding="utf-8")
+    if getattr(args, "gold", None):
+        context["evaluation"] = evaluate(completed, load_gold(args.gold))
+    if getattr(args, "stress_input", None):
+        stress_posts, _ = load_posts(args.stress_input)
+        _, stress_results = classify_posts(
+            provider,
+            args.topic.strip(),
+            stress_posts,
+            themes=themes,
+            on_response=lambda prompt, response: _append_transcript(
+                transcripts_path, prompt, response, provider.name, provider.model,
+                "stress-test"
+            ),
+        )
+        context["stress"] = {"posts": stress_posts, "results": stress_results}
+        if getattr(args, "stress_gold", None):
+            context["stress"]["evaluation"] = evaluate(
+                stress_results, load_gold(args.stress_gold))
+    write_report(args.output_dir, posts, completed, challenge, provider.name,
+                 provider.model, context)
     print(f"Reports and charts saved to {args.output_dir.resolve()}.")
 
 

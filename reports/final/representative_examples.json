@@ -4,17 +4,19 @@
     "post_id": "airbnb-15066586",
     "sentiment": "Positive",
     "emotion": "joy",
-    "topic": "apartment features and stay",
+    "topic": "overall experience",
     "evidence": "Wonderful stay- it was exactly what we needed.",
-    "confidence": 0.9
+    "evidence_verified": true,
+    "confidence": 0.85
   },
   {
     "text": "The flat is not in a good area, while we were fine you do have to be careful (even our cab driver told us that) I wouldn't stay again. The flat also does not have air con- the large bedroom had an obnoxiously loud fan which kept the one room cool, the rest of the house is very hot. So if you are going to stay here bear these things in mind.",
     "post_id": "airbnb-38893053",
     "sentiment": "Negative",
     "emotion": "frustration",
-    "topic": "neighborhood and comfort issues",
-    "evidence": "I wouldn't stay again. The flat also does not have air con",
+    "topic": "location and neighborhood",
+    "evidence": "The flat is not in a good area... I wouldn't stay again.",
+    "evidence_verified": true,
     "confidence": 0.9
   },
   {
@@ -22,26 +24,29 @@
     "post_id": "airbnb-146372642",
     "sentiment": "Neutral",
     "emotion": "other",
-    "topic": "noise versus convenience",
-    "evidence": "if you are not planning on staying out late it is very loud",
-    "confidence": 0.85
+    "topic": "noise and comfort",
+    "evidence": "There is a bar right outside the bedroom window so if you are not planning on staying out late it is very loud.",
+    "evidence_verified": true,
+    "confidence": 0.75
   },
   {
-    "text": "This may be a little late, but just to say Kenneth was quick to respond to our request. He left some supplies in the refrigerator and kindly showed us round downtown Albany. We were without a car and he arranged for his cousin Kristina to take us to supermarket. <br/>The apartment is large, clean with many original features. It is situated in an historical area that is fairly central, although like the rest of Albany you have to climb a steep hill to get to it if you are on foot. <br/>",
-    "post_id": "airbnb-21810844",
+    "text": "Perfect location. Noise was not an issue for me. Would love to have some more expected supplies: iron/board, coffee pods for special machine and better kitchen supplies.",
+    "post_id": "airbnb-293633912",
     "sentiment": "Positive",
-    "emotion": "joy",
-    "topic": "host hospitality and location",
-    "evidence": "The apartment is large, clean with many original features.",
-    "confidence": 0.9
+    "emotion": "other",
+    "topic": "apartment quality and amenities",
+    "evidence": "Perfect location.",
+    "evidence_verified": true,
+    "confidence": 0.75
   },
   {
-    "text": "The apartment was very clean and convenient to downtown. One thing to keep in mind: one bedroom is huge and the other is tiny, so if you're traveling with a friend you might have to flip a coin. :)",
-    "post_id": "airbnb-27434334",
-    "sentiment": "Positive",
-    "emotion": "joy",
-    "topic": "apartment cleanliness and convenience",
-    "evidence": "The apartment was very clean and convenient to downtown.",
-    "confidence": 0.9
+    "text": "Location is great but noisy avenue in front. Communication was easy and with details.",
+    "post_id": "airbnb-201092572",
+    "sentiment": "Neutral",
+    "emotion": "other",
+    "topic": "location and neighborhood",
+    "evidence": "Location is great but noisy avenue in front.",
+    "evidence_verified": true,
+    "confidence": 0.8
   }
 ]

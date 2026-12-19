@@ -13,7 +13,12 @@ For each post: `post_id`, `sentiment` (Positive/Negative/Neutral), `emotion`, `t
 - `reports/aggregate_summary.json` and `reports/report.md`
 - `reports/challenge_analysis.json` with aspect-level sentiments
 - `reports/prompts_and_responses.jsonl` with prompts and raw model responses
-- `reports/charts/` with sentiment, emotion, and theme distribution PNG charts
+- `reports/charts/` with sentiment, emotion, theme and sentiment-by-theme PNG charts
+- `reports/evaluation.json` (agreement with `--gold` hand labels) and `stress_test_results.json` (from `--stress-input`)
+
+`report.md` is fully generated: dataset provenance, cleaning counts, the exact prompt, per-example raw model JSON, key observations, hand-label agreement, the challenge analysis (with its prompt and JSON), and a sarcasm/slang/emoji/context discussion with an optional stress test.
+
+**Method notes.** Each post gets exactly one theme from a fixed taxonomy (`DEFAULT_THEMES`, or your own via `--themes-file`), so counts are comparable. Emotions outside the allowed list are rejected and retried, not silently remapped. Each result carries `evidence_verified` (whether the quote is verbatim in the post). HTML tags such as `<br/>` are stripped during cleaning.
 
 Posts may include an optional ISO-8601 `created_at` value. Potentially emerging topics are compared across the earlier/later halves only when at least 20 posts have parseable timestamps; otherwise the report clearly says temporal analysis is unavailable.
 
@@ -70,25 +75,32 @@ This makes one request for the five demo posts and one for the challenge analysi
 
 ## 5. Run the full assignment
 
-After adding your own `data/posts.csv`:
-
 ```bash
 python -m social_analysis \
   --input data/posts.csv \
-  --topic "YOUR SELECTED PRODUCT OR SERVICE" \
+  --topic "Airbnb guest stays" \
   --provider gemini \
   --batch-size 25 \
+  --themes-file data/themes_airbnb.txt \
+  --gold data/gold_labels.csv \
+  --stress-input data/stress_posts.csv --stress-gold data/stress_gold.csv \
+  --dataset-notes docs/DATASET.md \
   --output-dir reports/final
 ```
 
-Use `--provider groq` only if you configured and checked that provider. A batch size of 25 means about four post-classification calls plus one challenge call for 100 posts. Smaller batches use more calls and may help if the model returns malformed/truncated JSON. The application retries transient quota/server errors a few times, saves completed batches in `run_state.json`, and reports the error if it cannot proceed. After a temporary failure/reset, rerun with the same input/topic/provider/model and `--resume`. To switch providers, start a new output directory; a resume cannot mix provider/model results:
+`data/gold_labels.csv` holds 32 hand labels (sentiment/emotion/theme) drafted for validation, and `data/stress_posts.csv` holds 14 purpose-written hard posts (sarcasm, emoji, hashtags, slang, abbreviations, negation, mentions/URLs) with expected labels in `data/stress_gold.csv`. **Review and correct these labels yourself before submitting**; they are a starting point, not ground truth. Remove the three optional flags if you do not want them.
+
+**Free-tier rate limits.** Every API request (including retries, the challenge call and the stress batch) is spaced at least `--min-interval` seconds apart (default 6 s, about 10 requests/minute; also settable via `LLM_MIN_INTERVAL`). On HTTP 429/5xx the program waits 15 s, 30 s, 60 s, ... and retries up to 5 times. If you still hit 429, rerun with e.g. `--min-interval 15 --resume`; completed batches are not repeated. A full run is about 10 requests, so expect roughly one to two minutes of waiting.
+
+**Important:** results already in `reports/final/` were produced by the earlier prompt (free-text themes) and must be regenerated with the command above; the new prompt, taxonomy and report only take effect on a fresh run. Use `--provider groq` only if you configured and checked that provider. A batch size of 25 means about four post-classification calls plus one challenge call for 100 posts. Smaller batches use more calls and may help if the model returns malformed/truncated JSON. The application retries transient quota/server errors a few times, saves completed batches in `run_state.json`, and reports the error if it cannot proceed. After a temporary failure/reset, rerun with the same input/topic/provider/model and `--resume`. To switch providers, start a new output directory; a resume cannot mix provider/model results:
 
 ```bash
 python -m social_analysis \
   --input data/posts.csv \
-  --topic "YOUR SELECTED PRODUCT OR SERVICE" \
+  --topic "Airbnb guest stays" \
   --provider gemini \
   --batch-size 25 \
+  --themes-file data/themes_airbnb.txt \
   --output-dir reports/final \
   --resume
 ```
@@ -111,7 +123,7 @@ Resume is allowed only when topic, provider/model, and post IDs match the saved 
 python -m unittest discover -s tests -v
 ```
 
-The tests mock the LLM and check cleaning, response validation, challenge output, aggregation, and chart/report creation; they do not call either provider.
+The tests mock the LLM and check cleaning (including HTML tags), strict validation (themes, emotions, evidence), challenge output, hand-label evaluation, aggregation, and chart/report creation; they do not call either provider.
 
 ## Limitations
 

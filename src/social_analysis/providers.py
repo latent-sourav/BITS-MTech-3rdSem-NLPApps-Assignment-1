@@ -14,14 +14,29 @@ class ProviderError(RuntimeError):
 class LLMProvider(ABC):
     name: str
     model: str
+    # Minimum seconds between the START of consecutive API requests (client-side RPM
+    # limiter). Set from --min-interval / LLM_MIN_INTERVAL; 6s is about 10 requests/minute.
+    min_interval: float = 6.0
+    # Base wait after an HTTP 429/5xx; doubles each attempt (15s, 30s, 60s, ...).
+    backoff_base: float = 15.0
+    _last_request: float | None = None
 
     @abstractmethod
     def _request(self, prompt: str) -> str:
         """Return the raw text response from the configured model."""
 
-    def generate(self, prompt: str, retries: int = 3) -> str:
-        """Retry transient quota/server failures, then surface the error."""
+    def _throttle(self) -> None:
+        if self._last_request is not None and self.min_interval > 0:
+            wait = self.min_interval - (time.monotonic() - self._last_request)
+            if wait > 0:
+                print(f"Waiting {wait:.1f}s to respect the request-rate limit...", flush=True)
+                time.sleep(wait)
+        self._last_request = time.monotonic()
+
+    def generate(self, prompt: str, retries: int = 5) -> str:
+        """Throttle every request; retry quota/server failures with exponential backoff."""
         for attempt in range(retries):
+            self._throttle()
             try:
                 return self._request(prompt)
             except Exception as exc:
@@ -34,13 +49,17 @@ class LLMProvider(ABC):
                     if retryable:
                         raise ProviderError(
                             f"{self.name} returned HTTP {status_code} after {retries} attempts. "
-                            "Wait for quota to reset, reduce --batch-size, or explicitly select "
-                            "another configured provider."
+                            "Wait for quota to reset, increase --min-interval, reduce "
+                            "--batch-size, or explicitly select another configured provider; "
+                            "then rerun with --resume."
                         ) from exc
                     raise ProviderError(
                         f"{self.name} request failed for model {self.model}: {exc}"
                     ) from exc
-                time.sleep(2**attempt)
+                delay = self.backoff_base * 2**attempt
+                print(f"{self.name} HTTP {status_code}; retrying in {delay:.0f}s "
+                      f"(attempt {attempt + 2}/{retries})...", flush=True)
+                time.sleep(delay)
         raise AssertionError("unreachable")
 
 

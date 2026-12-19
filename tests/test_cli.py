@@ -27,7 +27,7 @@ class FakeProvider:
                     "post_id": post["post_id"],
                     "sentiment": "Negative",
                     "emotion": "frustration",
-                    "topic": "service",
+                    "topic": "service and support",
                     "evidence": post["text"],
                     "confidence": 0.8,
                 })
@@ -35,9 +35,13 @@ class FakeProvider:
         return json.dumps({
             "overall_sentiment": "Negative",
             "emotions": ["excitement", "anger"],
+            "dominant_emotion": "anger",
+            "why_not_neutral_or_positive": "Payment failure outweighs the UI praise.",
             "aspects": [
-                {"aspect": "interface", "sentiment": "Positive", "evidence": "cleaner"},
-                {"aspect": "payments", "sentiment": "Negative", "evidence": "crashing"},
+                {"aspect": "interface", "sentiment": "Positive", "emotion": "excitement",
+                 "evidence": "cleaner"},
+                {"aspect": "payments", "sentiment": "Negative", "emotion": "anger",
+                 "evidence": "crashing"},
             ],
             "confidence": 0.9,
             "justification": "Payment and support failures outweigh interface praise.",
@@ -81,7 +85,7 @@ class CliSmokeTests(unittest.TestCase):
                 5,
             )
             self.assertTrue((output_dir / "report.md").is_file())
-            self.assertEqual(len(list((output_dir / "charts").glob("*.png"))), 3)
+            self.assertEqual(len(list((output_dir / "charts").glob("*.png"))), 4)
 
     def test_assignment_run_rejects_fewer_than_100_posts(self):
         with tempfile.TemporaryDirectory() as directory:

@@ -1,0 +1,15 @@
+post_id,sentiment,emotion,theme,notes
+stress-01,Negative,frustration,host hospitality and communication,Sarcasm + eye-roll emoji
+stress-02,Positive,excitement,check-in and access,Emoji/hashtag carry the emotion
+stress-03,Neutral,other,apartment quality and amenities,"Slang; mixed praise/criticism"
+stress-04,Negative,uncertainty,price and value,"Abbreviations 'tbh','idk'; 'lol' is not amusement"
+stress-05,Positive,joy,host hospitality and communication,Mention and URL must be stripped
+stress-06,Positive,not identifiable,,Very short; understatement
+stress-07,Negative,frustration,check-in and access,Sarcasm with no emoji
+stress-08,Negative,frustration,apartment quality and amenities,Question form; abbreviation 'WFH'
+stress-09,Neutral,not identifiable,,Negated negative = lukewarm
+stress-10,Negative,sadness,other,Emoji-only emotion cue
+stress-11,Neutral,not identifiable,check-in and access,Factual message
+stress-12,Positive,excitement,apartment quality and amenities,'LOL' used for surprise
+stress-13,Negative,frustration,apartment quality and amenities,"Sarcasm, hashtag says so"
+stress-14,Positive,joy,apartment quality and amenities,Slang 'fire'; 'cringe' applies to the photos only
